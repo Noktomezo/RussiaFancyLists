@@ -3,6 +3,9 @@
   "rules": [
     {
       "domain_suffix": [
+        "126.net",
+        "127.net",
+        "163.com",
         "1drv.ms",
         "2ip.io",
         "360.cn",
@@ -56,6 +59,9 @@
         "amazonaws.com",
         "amazontrust.com",
         "anticheatexpert.com",
+        "anycubic.com",
+        "anycubic.ru",
+        "anycubic3d.com",
         "apple-cloudkit.com",
         "apple-dns.com",
         "apple-dns.net",
@@ -293,6 +299,7 @@
         "live.net",
         "lync.com",
         "mac.com",
+        "makeronline.com",
         "map-care.com",
         "marketplace.visualstudio.com",
         "mchose.com.cn",
@@ -366,6 +373,7 @@
         "nintendo.com.uk",
         "nintendo.net",
         "np.scea.com",
+        "nstool.netease.com",
         "nvidia.com",
         "nyphy.io",
         "office.com",
