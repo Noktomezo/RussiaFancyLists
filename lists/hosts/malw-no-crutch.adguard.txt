@@ -93,7 +93,6 @@
 ||payment.deezer.com^$dnsrewrite=NOERROR;A;217.60.179.6
 ||www.deezer.com^$dnsrewrite=NOERROR;A;217.60.179.6
 ||deezer.com^$dnsrewrite=NOERROR;A;48.102.233.174
-||payment.deezer.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||www.deezer.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||dyson.com^$dnsrewrite=NOERROR;A;217.60.179.6
 ||www.dyson.com^$dnsrewrite=NOERROR;A;217.60.179.6
@@ -128,6 +127,7 @@
 ||fitbit-pa.googleapis.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||fitbitvestibuleshim-pa.googleapis.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||generativelanguage.googleapis.com^$dnsrewrite=NOERROR;A;48.102.233.174
+||proactivebackend-pa.googleapis.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||robinfrontend-pa.googleapis.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||assets.grok.com^$dnsrewrite=NOERROR;A;217.60.179.6
 ||grok.com^$dnsrewrite=NOERROR;A;217.60.179.6
@@ -158,6 +158,7 @@
 ||client-api.linear.app^$dnsrewrite=NOERROR;A;48.102.233.174
 ||constellation.linear.app^$dnsrewrite=NOERROR;A;48.102.233.174
 ||linear.app^$dnsrewrite=NOERROR;A;48.102.233.174
+||public.linear.app^$dnsrewrite=NOERROR;A;48.102.233.174
 ||s.linear.app^$dnsrewrite=NOERROR;A;48.102.233.174
 ||static.linear.app^$dnsrewrite=NOERROR;A;48.102.233.174
 ||uploads.linear.app^$dnsrewrite=NOERROR;A;48.102.233.174
@@ -216,7 +217,6 @@
 ||www.patreon.com^$dnsrewrite=NOERROR;A;217.60.179.6
 ||patreon.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||www.patreon.com^$dnsrewrite=NOERROR;A;48.102.233.174
-||patreonusercontent.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||o.pki.goog^$dnsrewrite=NOERROR;A;48.102.233.174
 ||accounts.spotify.com^$dnsrewrite=NOERROR;A;217.60.179.6
 ||api-partner.spotify.com^$dnsrewrite=NOERROR;A;217.60.179.6
@@ -253,9 +253,6 @@
 ||exp.wg.spotify.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||gae2-spclient.spotify.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||gce.spotify.com^$dnsrewrite=NOERROR;A;48.102.233.174
-||gew1-dealer.g2.spotify.com^$dnsrewrite=NOERROR;A;48.102.233.174
-||gew1-dealer.spotify.com^$dnsrewrite=NOERROR;A;48.102.233.174
-||gew1-spclient.spotify.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||gnl-spclient.spotify.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||guc3-dealer.g2.spotify.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||guc3-spclient.spotify.com^$dnsrewrite=NOERROR;A;48.102.233.174
@@ -282,7 +279,6 @@
 ||heads4-fa-tls13.spotifycdn.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||image-cdn-fa.spotifycdn.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||mrkt.spotifycdn.com^$dnsrewrite=NOERROR;A;48.102.233.174
-||pickasso.spotifycdn.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||podz-content.spotifycdn.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||seed-mix-image.spotifycdn.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||spotifycdn.com^$dnsrewrite=NOERROR;A;48.102.233.174

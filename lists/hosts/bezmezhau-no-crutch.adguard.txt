@@ -85,6 +85,7 @@
 ||coreweave.com^$dnsrewrite=NOERROR;A;143.20.64.55
 ||corsair.com^$dnsrewrite=NOERROR;A;143.20.64.55
 ||www3.corsair.com^$dnsrewrite=NOERROR;A;143.20.64.55
+||coursera.com^$dnsrewrite=NOERROR;A;143.20.64.55
 ||cursor-cdn.com^$dnsrewrite=NOERROR;A;143.20.64.55
 ||cursor.sh^$dnsrewrite=NOERROR;A;31.58.216.201
 ||cursorapi.com^$dnsrewrite=NOERROR;A;143.20.64.55
@@ -370,6 +371,7 @@
 ||static.superpharm.eu^$dnsrewrite=NOERROR;A;143.20.64.55
 ||superpharm.eu^$dnsrewrite=NOERROR;A;143.20.64.55
 ||superpharm.pl^$dnsrewrite=NOERROR;A;143.20.64.55
+||surveymonkey.com^$dnsrewrite=NOERROR;A;143.20.64.55
 ||tableau.com^$dnsrewrite=NOERROR;A;143.20.64.55
 ||controlplane.tailscale.com^$dnsrewrite=NOERROR;A;143.20.64.55
 ||pkgs.tailscale.com^$dnsrewrite=NOERROR;A;143.20.64.55
