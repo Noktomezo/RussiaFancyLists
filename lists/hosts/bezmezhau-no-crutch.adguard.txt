@@ -179,6 +179,7 @@
 ||intel.de^$dnsrewrite=NOERROR;A;143.20.64.55
 ||intel.se^$dnsrewrite=NOERROR;A;143.20.64.55
 ||www.intel.com^$dnsrewrite=NOERROR;A;143.20.64.55
+||api.app.prod.grazie.aws.intellij.net^$dnsrewrite=NOERROR;A;143.20.64.55
 ||downloads.intercomcdn.com^$dnsrewrite=NOERROR;A;143.20.64.55
 ||account.jetbrains.com^$dnsrewrite=NOERROR;A;143.20.64.55
 ||api.jetbrains.ai^$dnsrewrite=NOERROR;A;143.20.64.55
