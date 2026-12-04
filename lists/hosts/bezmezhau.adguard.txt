@@ -282,6 +282,7 @@
 ||account.jetbrains.com^$dnsrewrite=NOERROR;A;143.20.64.55
 ||api.jetbrains.ai^$dnsrewrite=NOERROR;A;143.20.64.55
 ||datalore.jetbrains.com^$dnsrewrite=NOERROR;A;143.20.64.55
+||download.jetbrains.com^$dnsrewrite=NOERROR;A;143.20.64.55
 ||jetbrains.ai^$dnsrewrite=NOERROR;A;143.20.64.55
 ||jetbrains.space^$dnsrewrite=NOERROR;A;143.20.64.55
 ||plugins.jetbrains.com^$dnsrewrite=NOERROR;A;143.20.64.55
