@@ -42,17 +42,13 @@ ff02::2 ip6-allrouters
 52.222.149.31 ubisoft.com
 
 # Geoblock
-152.228.98.30 anthropic.com
-191.217.212.117 api.anthropic.com console.anthropic.com
-152.228.98.30 ab.chatgpt.com
-152.228.98.30 a.claude.ai claude.ai platform.claude.com
-31.31.207.68 claude.com
-152.228.98.30 claudeusercontent.com
+152.228.98.30 anthropic.com api.anthropic.com console.anthropic.com
+152.228.98.30 ab.chatgpt.com chatgpt.com operator.chatgpt.com sora.chatgpt.com
+152.228.98.30 a.claude.ai claude.ai claude.com platform.claude.com
 31.31.207.68 api-free.deepl.com backend.deepl.com deepl.com login-wall.deepl.com s.deepl.com w.deepl.com www.deepl.com www2.deepl.com
 152.228.98.30 gemini.google.com geminiweb-pa.clients6.google.com
-191.217.212.117 assets.grok.com grok.com
 31.31.207.68 api.manus.im manus.im
-191.217.212.117 files.oaiusercontent.com oaiusercontent.com sdmntpritalynorth.oaiusercontent.com sdmntprnortheu.oaiusercontent.com sdmntprpolandcentral.oaiusercontent.com sdmntprukwest.oaiusercontent.com
+31.31.207.68 copilot.microsoft.com
 152.228.98.30 api.openai.com
 31.31.207.68 android.chat.openai.com auth.openai.com auth0.openai.com cdn.platform.openai.com chat.openai.com developers.openai.com ios.chat.openai.com openai.com platform.openai.com tcr9i.chat.openai.com videos.openai.com
 31.31.207.68 accounts.x.ai console.x.ai x.ai

@@ -3,14 +3,16 @@
 
 ! Geoblock
 ||anthropic.com^$dnsrewrite=NOERROR;A;152.228.98.30
-||api.anthropic.com^$dnsrewrite=NOERROR;A;191.217.212.117
-||console.anthropic.com^$dnsrewrite=NOERROR;A;191.217.212.117
+||api.anthropic.com^$dnsrewrite=NOERROR;A;152.228.98.30
+||console.anthropic.com^$dnsrewrite=NOERROR;A;152.228.98.30
 ||ab.chatgpt.com^$dnsrewrite=NOERROR;A;152.228.98.30
+||chatgpt.com^$dnsrewrite=NOERROR;A;152.228.98.30
+||operator.chatgpt.com^$dnsrewrite=NOERROR;A;152.228.98.30
+||sora.chatgpt.com^$dnsrewrite=NOERROR;A;152.228.98.30
 ||a.claude.ai^$dnsrewrite=NOERROR;A;152.228.98.30
 ||claude.ai^$dnsrewrite=NOERROR;A;152.228.98.30
+||claude.com^$dnsrewrite=NOERROR;A;152.228.98.30
 ||platform.claude.com^$dnsrewrite=NOERROR;A;152.228.98.30
-||claude.com^$dnsrewrite=NOERROR;A;31.31.207.68
-||claudeusercontent.com^$dnsrewrite=NOERROR;A;152.228.98.30
 ||api-free.deepl.com^$dnsrewrite=NOERROR;A;31.31.207.68
 ||backend.deepl.com^$dnsrewrite=NOERROR;A;31.31.207.68
 ||deepl.com^$dnsrewrite=NOERROR;A;31.31.207.68
@@ -21,16 +23,9 @@
 ||www2.deepl.com^$dnsrewrite=NOERROR;A;31.31.207.68
 ||gemini.google.com^$dnsrewrite=NOERROR;A;152.228.98.30
 ||geminiweb-pa.clients6.google.com^$dnsrewrite=NOERROR;A;152.228.98.30
-||assets.grok.com^$dnsrewrite=NOERROR;A;191.217.212.117
-||grok.com^$dnsrewrite=NOERROR;A;191.217.212.117
 ||api.manus.im^$dnsrewrite=NOERROR;A;31.31.207.68
 ||manus.im^$dnsrewrite=NOERROR;A;31.31.207.68
-||files.oaiusercontent.com^$dnsrewrite=NOERROR;A;191.217.212.117
-||oaiusercontent.com^$dnsrewrite=NOERROR;A;191.217.212.117
-||sdmntpritalynorth.oaiusercontent.com^$dnsrewrite=NOERROR;A;191.217.212.117
-||sdmntprnortheu.oaiusercontent.com^$dnsrewrite=NOERROR;A;191.217.212.117
-||sdmntprpolandcentral.oaiusercontent.com^$dnsrewrite=NOERROR;A;191.217.212.117
-||sdmntprukwest.oaiusercontent.com^$dnsrewrite=NOERROR;A;191.217.212.117
+||copilot.microsoft.com^$dnsrewrite=NOERROR;A;31.31.207.68
 ||api.openai.com^$dnsrewrite=NOERROR;A;152.228.98.30
 ||android.chat.openai.com^$dnsrewrite=NOERROR;A;31.31.207.68
 ||auth.openai.com^$dnsrewrite=NOERROR;A;31.31.207.68
