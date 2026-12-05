@@ -5,442 +5,515 @@ ff02::1 ip6-allnodes
 ff02::2 ip6-allrouters
 
 # Geoblock
-107.175.76.134 aave.com
-192.3.233.253 aave.com
-192.255.159.241 adobe.io
-192.3.233.253 adobe.io
-192.255.159.240 affinity.studio
-192.3.233.253 affinity.studio
-192.255.159.240 amd.com
-192.255.159.241 amd.com login.amd.com
-192.3.233.253 login.amd.com
-192.255.159.240 analog.com
-192.255.159.241 analog.com
-107.175.76.134 anthropic.com api.anthropic.com console.anthropic.com
-192.255.159.240 api.anthropic.com
-192.255.159.241 console.anthropic.com
-192.3.233.253 anthropic.com
-192.255.159.240 web.archive.org
-192.3.233.253 web.archive.org
-192.255.159.240 arduino.cc
-192.3.233.253 arduino.cc
-192.255.159.240 atlassian.com marketplace.atlassian.com
-192.255.159.241 marketplace.atlassian.com
-192.3.233.253 atlassian.com
-107.175.76.134 ws.audioscrobbler.com
-192.255.159.240 ws.audioscrobbler.com
-107.175.76.134 autodesk.com autodesk.net
-192.255.159.240 accounts.autodesk.com autodesk.net damassets.autodesk.net dl.appstreaming.autodesk.com
-192.255.159.241 efulfillment.autodesk.com www.autodesk.com
-192.3.233.253 accounts.autodesk.com autodesk.com damassets.autodesk.net dl.appstreaming.autodesk.com efulfillment.autodesk.com www.autodesk.com
-107.175.76.134 avast.com avast.ru
-192.255.159.240 avast.ru
-192.3.233.253 avast.com
-107.175.76.134 badoo.com
-192.255.159.240 badoo.app
-192.255.159.241 badoo.app
-192.3.233.253 badoo.com
-192.255.159.240 badoocdn.com
-192.3.233.253 badoocdn.com
-192.255.159.240 basecamp.com
-192.3.233.253 basecamp.com
-107.175.76.134 basecampapi.com
-192.255.159.241 3.basecampapi.com basecampapi.com
-192.3.233.253 3.basecampapi.com
-192.255.159.240 bestbuy.com
-192.3.233.253 bestbuy.com
-107.175.76.134 edgeservices.bing.com rewards.bing.com sydney.bing.com
-192.255.159.240 rewards.bing.com sydney.bing.com
-192.255.159.241 edgeservices.bing.com
-107.175.76.134 ai-chat.bsg.brave.com
-192.255.159.240 brave.com
-192.255.159.241 ai-chat.bsg.brave.com brave.com
-107.175.76.134 game-assets.brawlstarsgame.com
-192.3.233.253 game-assets.brawlstarsgame.com
-107.175.76.134 profile.broadcom.com
-192.255.159.240 profile.broadcom.com
-107.175.76.134 buf.build
-192.255.159.241 buf.build
-107.175.76.134 bumble.com
-192.255.159.241 bumble.com
-107.175.76.134 buymeacoffee.com
-192.3.233.253 buymeacoffee.com
-107.175.76.134 www.canva.com
-192.255.159.240 canva-apps.com canva.com canva.dev static.canva.com
-192.255.159.241 canva.com canva.dev content-management-files.canva.com static.canva.com www.canva.com
-192.3.233.253 canva-apps.com content-management-files.canva.com
-107.175.76.134 capcut.com
-192.255.159.241 capcut.com
-107.175.76.134 ab.chatgpt.com webrtc.chatgpt.com
-192.255.159.240 operator.chatgpt.com sora.chatgpt.com webrtc.chatgpt.com
-192.255.159.241 chatgpt.com
-192.3.233.253 ab.chatgpt.com chatgpt.com operator.chatgpt.com sora.chatgpt.com
-192.255.159.240 cici.com
-192.255.159.241 cici.com
-192.255.159.240 game-assets.clashofclans.com
-192.3.233.253 game-assets.clashofclans.com
-192.255.159.241 game-assets.clashroyaleapp.com
-192.3.233.253 game-assets.clashroyaleapp.com
-107.175.76.134 claude.ai claude.com
-192.255.159.240 a.claude.ai claude.com platform.claude.com
-192.255.159.241 claude.ai
-192.3.233.253 a.claude.ai platform.claude.com
-192.255.159.241 claudemcpclient.com
-192.3.233.253 claudemcpclient.com
-107.175.76.134 claudeusercontent.com
-192.255.159.240 claudeusercontent.com
-107.175.76.134 clickup.com
-192.255.159.240 clickup.com
-107.175.76.134 inference.codeium.com unleash.codeium.com windsurf-stable.codeium.com
-192.255.159.240 codeium.com server.codeium.com web-backend.codeium.com windsurf-telemetry.codeium.com
-192.255.159.241 unleash.codeium.com web-backend.codeium.com windsurf-telemetry.codeium.com
-192.3.233.253 codeium.com inference.codeium.com server.codeium.com windsurf-stable.codeium.com
-107.175.76.134 coreweave.com
-192.3.233.253 coreweave.com
-192.255.159.240 corsair.com www3.corsair.com
-192.255.159.241 corsair.com
-192.3.233.253 www3.corsair.com
-107.175.76.134 crunchyroll.com
-192.255.159.240 crunchyroll.com
-107.175.76.134 cursor-cdn.com
-192.3.233.253 cursor-cdn.com
-107.175.76.134 auth.deepl.com clearance.deepl.com dict.deepl.com errortracking.deepl.com experimentation-grpc.deepl.com experimentation.deepl.com ita-free.www.deepl.com s.deepl.com shield.deepl.com voice-proxy.www.deepl.com w.deepl.com www2.deepl.com
-192.255.159.240 api-free.deepl.com backend.deepl.com checkout.www.deepl.com clearance.deepl.com deepl.com ita-free.app.deepl.com ita-free.www.deepl.com login-wall.deepl.com shield.deepl.com voice-proxy.www.deepl.com write-free.www.deepl.com www.deepl.com
-192.255.159.241 auth.deepl.com backend.deepl.com deepl.com errortracking.deepl.com experimentation-grpc.deepl.com gtm.deepl.com login-wall.deepl.com oneshot-free.www.deepl.com ott.deepl.com w.deepl.com
-192.3.233.253 api-free.deepl.com checkout.www.deepl.com dict.deepl.com experimentation.deepl.com gtm.deepl.com ita-free.app.deepl.com oneshot-free.www.deepl.com ott.deepl.com s.deepl.com write-free.www.deepl.com www.deepl.com www2.deepl.com
-107.175.76.134 deezer.com payment.deezer.com
-192.255.159.240 payment.deezer.com www.deezer.com
-192.255.159.241 deezer.com www.deezer.com
-107.175.76.134 dell.com
-192.255.159.240 www.dell.com
-192.255.159.241 dell.com dl.dell.com
-192.3.233.253 dl.dell.com www.dell.com
-107.175.76.134 afcs.dellcdn.com dellcdn.com
-192.255.159.241 afcs.dellcdn.com dellcdn.com
-107.175.76.134 designify.com
-192.255.159.241 designify.com
-107.175.76.134 digikey.com
-192.255.159.240 digikey.com
-107.175.76.134 digikeyassets.com
-192.255.159.240 digikeyassets.com
-192.255.159.240 dtm8.dinamicagenerale.com
-192.255.159.241 dtm8.dinamicagenerale.com
-107.175.76.134 dola.com
-192.255.159.240 dola.com
-107.175.76.134 dyson.com dyson.se www.dyson.com
-192.255.159.240 dyson.de
-192.255.159.241 dyson.com dyson.de www.dyson.com
-192.3.233.253 dyson.se
-192.255.159.240 api.elevenlabs.io help.elevenlabs.io
-192.255.159.241 api.elevenlabs.io api.us.elevenlabs.io elevenlabs.io help.elevenlabs.io
-192.3.233.253 api.us.elevenlabs.io elevenlabs.io
-107.175.76.134 elevenreader.io
-192.255.159.240 elevenreader.io
-107.175.76.134 elgato.com www.elgato.com
-192.255.159.240 marketplace.elgato.com
-192.255.159.241 elgato.com marketplace.elgato.com www.elgato.com
-192.255.159.240 eneba.com
-192.3.233.253 eneba.com
-107.175.76.134 enscape3d.com
-192.255.159.240 enscape3d.com
-192.255.159.241 f00.esfr.pl
-192.3.233.253 f00.esfr.pl
-192.255.159.240 etsy.com
-192.3.233.253 etsy.com
-192.255.159.240 euro.com.pl
-192.255.159.241 euro.com.pl
-192.255.159.241 evike.com
-192.3.233.253 evike.com
-107.175.76.134 octanorm.expo.shop
-192.255.159.241 octanorm.expo.shop
-192.255.159.240 api.fitbit.com
-192.3.233.253 api.fitbit.com
-192.255.159.241 formula1.com
-192.3.233.253 formula1.com
-107.175.76.134 framer.com
-192.3.233.253 framer.com
-192.255.159.240 g2a.com
-192.255.159.241 g2a.com
-192.255.159.240 game8.co
-192.255.159.241 game8.co
-107.175.76.134 gamestop.com
-192.255.159.241 gamestop.com
-107.175.76.134 genspark.ai
-192.3.233.253 genspark.ai
-107.175.76.134 alkalimakersuite-pa.clients6.google.com bard.google.com discuss.ai.google.dev gemini.google.com jules.google.com notebooklm.google.com webchannel-alkalimakersuite-pa.clients6.google.com
-192.255.159.240 aistudio.google.com fitbit.google.com notebooklm.google.com webchannel-alkalimakersuite-pa.clients6.google.com
-192.255.159.241 alkalimakersuite-pa.clients6.google.com fitbit.google.com flow.google.com gemini.google.com geminiweb-pa.clients6.google.com lookerstudio.google.com notebook.google.com
-192.3.233.253 aistudio.google.com bard.google.com discuss.ai.google.dev flow.google.com geminiweb-pa.clients6.google.com jules.google.com lookerstudio.google.com notebook.google.com
-107.175.76.134 assistant-s3-pa.googleapis.com fitbit-pa.googleapis.com fitbitvestibuleshim-pa.googleapis.com robinfrontend-pa.googleapis.com
-192.255.159.240 aisandbox-pa.googleapis.com assistant-s3-pa.googleapis.com generativelanguage.googleapis.com proactivebackend-pa.googleapis.com robinfrontend-pa.googleapis.com
-192.255.159.241 aisandbox-pa.googleapis.com fitbit-pa.googleapis.com fitbitvestibuleshim-pa.googleapis.com generativelanguage.googleapis.com proactivebackend-pa.googleapis.com
-107.175.76.134 assets.grok.com grok.com
-192.255.159.240 assets.grok.com grok.com
-192.255.159.240 console.groq.com
-192.255.159.241 console.groq.com
-192.255.159.241 guidedhacking.com
-192.3.233.253 guidedhacking.com
-107.175.76.134 guilded.gg
-192.255.159.240 guilded.gg
-107.175.76.134 hume.ai
-192.3.233.253 hume.ai
-107.175.76.134 ikea.com
-192.3.233.253 ikea.com
-107.175.76.134 api.imgur.com
-192.255.159.241 api.imgur.com
-192.255.159.241 indeed.com
-192.3.233.253 indeed.com
-107.175.76.134 intel.com intel.de intel.se
-192.255.159.240 www.intel.com
-192.255.159.241 intel.com intel.de www.intel.com
-192.3.233.253 intel.se
-107.175.76.134 iperf3serverlist.net
-192.255.159.241 iperf3serverlist.net
-107.175.76.134 plugins.jetbrains.com
-192.255.159.240 account.jetbrains.com api.jetbrains.ai datalore.jetbrains.com jetbrains.space youtrack.jetbrains.com
-192.255.159.241 account.jetbrains.com api.jetbrains.ai download.jetbrains.com jetbrains.com plugins.jetbrains.com
-192.3.233.253 datalore.jetbrains.com download.jetbrains.com jetbrains.com jetbrains.space youtrack.jetbrains.com
-192.255.159.240 kaleido.ai
-192.3.233.253 kaleido.ai
-107.175.76.134 labs.google
-192.255.159.240 labs.google
-107.175.76.134 last.fm
-192.3.233.253 last.fm
-107.175.76.134 lego.com
-192.255.159.240 lego.com
-107.175.76.134 client-api.linear.app public.linear.app s.linear.app
-192.255.159.240 client-api.linear.app static.linear.app uploads.linear.app
-192.255.159.241 constellation.linear.app linear.app public.linear.app s.linear.app uploads.linear.app
-192.3.233.253 constellation.linear.app linear.app static.linear.app
-192.255.159.241 linguee.com
-192.3.233.253 linguee.com
-107.175.76.134 m3u.in
-192.255.159.241 m3u.in
-192.255.159.240 make.com
-192.255.159.241 make.com
-192.255.159.240 makita.co.nz
-192.255.159.241 makita.co.nz
-192.255.159.241 makitalatinamerica.com
-192.3.233.253 makitalatinamerica.com
-107.175.76.134 malwarebytes.com
-192.255.159.241 downloads.malwarebytes.com malwarebytes.com
-192.3.233.253 downloads.malwarebytes.com
-107.175.76.134 manus.im
-192.255.159.240 manus.im
-192.255.159.241 api.manus.im
-192.3.233.253 api.manus.im
-192.255.159.241 manybooks.net
-192.3.233.253 manybooks.net
-107.175.76.134 trae-api-sg.mchost.guru
-192.255.159.240 api16-normal-alisg.mchost.guru trae-api-sg.mchost.guru
-192.3.233.253 api16-normal-alisg.mchost.guru
-192.255.159.240 mediaexpert.pl
-192.3.233.253 mediaexpert.pl
-107.175.76.134 mediamarkt.pl
-192.3.233.253 mediamarkt.pl
-192.255.159.240 meta.ai
-192.3.233.253 meta.ai
-192.255.159.240 microcenter.com
-192.3.233.253 microcenter.com
-107.175.76.134 microchip.com
-192.3.233.253 microchip.com
-107.175.76.134 copilot.microsoft.com
-192.255.159.240 copilot.microsoft.com designer.microsoft.com
-192.3.233.253 designer.microsoft.com
-192.255.159.240 dr.miromind.ai
-192.255.159.241 dr.miromind.ai
-107.175.76.134 cms-images.mmst.eu
-192.255.159.241 cms-images.mmst.eu
-107.175.76.134 game.mocogame.com
-192.3.233.253 game.mocogame.com
-107.175.76.134 img.modivo.cloud modivo.pl
-192.255.159.240 img.modivo.cloud
-192.3.233.253 modivo.pl
-107.175.76.134 account.mongodb.com cloud.mongodb.com
-192.255.159.241 account.mongodb.com mongodb.com
-192.3.233.253 cloud.mongodb.com mongodb.com
-192.255.159.240 monica.im
-192.255.159.241 monica.im
-107.175.76.134 mouser.com
-192.255.159.241 mouser.com
-192.255.159.240 myjetbrains.com
-192.255.159.241 myjetbrains.com
-192.255.159.240 app.n8n.cloud n8n.cloud
-192.255.159.241 app.n8n.cloud n8n.cloud
-192.255.159.240 naukimg.com static.naukimg.com
-192.255.159.241 naukimg.com static.naukimg.com
-107.175.76.134 naukri.com
-192.255.159.240 naukri.com
-107.175.76.134 downloads.ndi.tv
-192.255.159.241 downloads.ndi.tv ndi.tv
-192.3.233.253 ndi.tv
-107.175.76.134 console.neon.tech
-192.255.159.241 console.neon.tech
-192.255.159.241 netapp.com
-192.3.233.253 netapp.com
-107.175.76.134 calendar.notion.so notion.so
-192.255.159.240 app.notion.com calendar.notion.so notion.com notion.so
-192.255.159.241 notion.com www.notion.so
-192.3.233.253 app.notion.com www.notion.so
-192.255.159.241 developer.nvidia.com
-192.3.233.253 developer.nvidia.com
-107.175.76.134 cdn.oaistatic.com
-192.255.159.241 oaistatic.com
-192.3.233.253 cdn.oaistatic.com oaistatic.com
-107.175.76.134 oaiusercontent.com sdmntprnortheu.oaiusercontent.com sdmntprukwest.oaiusercontent.com
-192.255.159.240 sdmntpritalynorth.oaiusercontent.com sdmntprpolandcentral.oaiusercontent.com
-192.255.159.241 files.oaiusercontent.com sdmntpritalynorth.oaiusercontent.com sdmntprpolandcentral.oaiusercontent.com
-192.3.233.253 files.oaiusercontent.com oaiusercontent.com sdmntprnortheu.oaiusercontent.com sdmntprukwest.oaiusercontent.com
-192.255.159.240 octanorm.com
-192.3.233.253 octanorm.com
-107.175.76.134 geolocation.onetrust.com
-192.3.233.253 geolocation.onetrust.com
-107.175.76.134 api.openai.com auth0.openai.com cdn.platform.openai.com chat.openai.com platform.openai.com
-192.255.159.240 android.chat.openai.com api.openai.com chat.openai.com openai.com tcr9i.chat.openai.com videos.openai.com
-192.255.159.241 auth.openai.com cdn.platform.openai.com developers.openai.com ios.chat.openai.com openai.com videos.openai.com
-192.3.233.253 android.chat.openai.com auth.openai.com auth0.openai.com developers.openai.com ios.chat.openai.com platform.openai.com tcr9i.chat.openai.com
-192.255.159.240 ciscobinary.openh264.org
-192.3.233.253 ciscobinary.openh264.org
-192.255.159.240 openrouter.ai
-192.255.159.241 openrouter.ai
-107.175.76.134 cloud.oracle.com
-192.255.159.241 cloud.oracle.com oracle.com
-192.3.233.253 oracle.com
-107.175.76.134 padi.com
-192.255.159.241 padi.com
-192.255.159.240 pandasecurity.com
-192.255.159.241 pandasecurity.com
-192.255.159.240 builds.parsec.app
-192.255.159.241 builds.parsec.app
-192.255.159.241 pcmag.com
-192.3.233.253 pcmag.com
-192.255.159.240 pi.ai
-192.255.159.241 pi.ai
-107.175.76.134 o.pki.goog
-192.255.159.240 o.pki.goog
-107.175.76.134 eu.posthog.com
-192.255.159.241 eu.posthog.com
-192.255.159.240 powertoolsuk.co.uk
-192.255.159.241 powertoolsuk.co.uk
-192.255.159.240 promods.net
-192.3.233.253 promods.net
-192.255.159.240 images.pump.fun swap-api.pump.fun
-192.255.159.241 frontend-api-v3.pump.fun pump.fun swap-api.pump.fun
-192.3.233.253 frontend-api-v3.pump.fun images.pump.fun pump.fun
-192.255.159.241 qoder.com
-192.3.233.253 qoder.com
-192.255.159.240 anthropic.qualtrics.com
-192.255.159.241 anthropic.qualtrics.com
-107.175.76.134 qwant.com www.qwant.com
-192.255.159.240 www.qwant.com
-192.3.233.253 qwant.com
-192.255.159.241 remove.bg
-192.3.233.253 remove.bg
-107.175.76.134 reve.art reve.com
-192.255.159.241 app.reve.com reve.art
-192.3.233.253 app.reve.com reve.com
-107.175.76.134 romsgames.net
-192.255.159.240 romsgames.net
-192.255.159.241 blogs.sap.com
-192.3.233.253 blogs.sap.com
-192.255.159.240 scribd.com
-192.3.233.253 scribd.com
-192.255.159.240 se.com
-192.3.233.253 se.com
-107.175.76.134 securitytrails.com
-192.255.159.241 securitytrails.com
-192.255.159.240 singlekey-id.com
-192.3.233.253 singlekey-id.com
-107.175.76.134 3dwarehouse.sketchup.com extensions.sketchup.com sketchup.com
-192.255.159.241 extensions.sketchup.com sketchup.com
-192.3.233.253 3dwarehouse.sketchup.com
-107.175.76.134 account.spotify.com accounts.spotify.com analytics.spotify.com ap-gew1.spotify.com ap-gew4.spotify.com ap.spotify.com clienttoken.spotify.com content.spotify.com crashdump.spotify.com dealer-wg.spotify.com dealer.spotify.com desktop.spotify.com edge-web.dual-gslb.spotify.com exp.wg.spotify.com gew1-dealer.g2.spotify.com gew1-dealer.spotify.com guc3-dealer.g2.spotify.com gue1-dealer.g2.spotify.com gue1-spclient.spotify.com image-upload.spotify.com logger.spotify.com login.app.spotify.com login5.spotify.com pixel-static.spotify.com pixel.spotify.com web-partner.spotify.com www.spotify.com xpui.app.spotify.com
-192.255.159.240 aet.spotify.com ap-gae2.spotify.com ap-sto3.spotify.com ap.spotify.com api-partner.spotify.com api.spotify.com apresolve.spotify.com client.spotify.com connect.spotify.com dealer-wg.spotify.com desktop.spotify.com gae2-spclient.spotify.com gce.spotify.com gew1-spclient.spotify.com guc3-dealer.g2.spotify.com guc3-spclient.spotify.com gue1-dealer.g2.spotify.com log.spotify.com logger.spotify.com login.spotify.com metrics.spotify.com spclient.spotify.com
-192.255.159.241 account.spotify.com aet.spotify.com ap-gew1.spotify.com ap-gew4.spotify.com ap-guc3.spotify.com ap-gue1.spotify.com api-partner.spotify.com api.spotify.com auth.spotify.com clienttoken.spotify.com exp.wg.spotify.com gae2-spclient.spotify.com gnl-spclient.spotify.com log.spotify.com login.app.spotify.com login5.spotify.com pixel.spotify.com spclient.wg.spotify.com spotify.com www.spotify.com xpui.app.spotify.com
-192.3.233.253 accounts.spotify.com analytics.spotify.com ap-gae2.spotify.com ap-guc3.spotify.com ap-gue1.spotify.com ap-sto3.spotify.com apresolve.spotify.com auth.spotify.com client.spotify.com connect.spotify.com content.spotify.com crashdump.spotify.com dealer.spotify.com edge-web.dual-gslb.spotify.com gce.spotify.com gew1-dealer.g2.spotify.com gew1-dealer.spotify.com gew1-spclient.spotify.com gnl-spclient.spotify.com guc3-spclient.spotify.com gue1-spclient.spotify.com image-upload.spotify.com login.spotify.com metrics.spotify.com pixel-static.spotify.com spclient.spotify.com spclient.wg.spotify.com spotify.com web-partner.spotify.com
-107.175.76.134 api-global.squareup.com
-192.255.159.240 api.squareup.com
-192.255.159.241 api-global.squareup.com api.squareup.com squareup.com
-192.3.233.253 squareup.com
-107.175.76.134 strava.com
-192.255.159.240 strava.com
-107.175.76.134 clashofclans.inbox.supercell.com security.id.supercell.com store.supercell.com
-192.255.159.240 accounts.supercell.com cdn.id.supercell.com clashofclans.inbox.supercell.com security.id.supercell.com
-192.255.159.241 accounts.supercell.com cdn.id.supercell.com store.supercell.com
-107.175.76.134 superpharm.eu superpharm.pl
-192.255.159.240 static.superpharm.eu superpharm.eu superpharm.pl
-192.255.159.241 static.superpharm.eu
-107.175.76.134 tableau.com
-192.255.159.241 tableau.com
-192.255.159.240 controlplane.tailscale.com
-192.3.233.253 controlplane.tailscale.com
-107.175.76.134 download.teamviewer.com
-192.3.233.253 download.teamviewer.com
-192.255.159.241 ti.com
-192.3.233.253 ti.com
-192.255.159.240 api-sg-central.trae.ai api.trae.ai
-192.255.159.241 api-sg-central.trae.ai api.trae.ai
-107.175.76.134 tria.ge
-192.255.159.241 tria.ge
-192.255.159.241 trueachievements.com
-192.3.233.253 trueachievements.com
-107.175.76.134 static-assets-1.truthsocial.com
-192.255.159.241 static-assets-1.truthsocial.com truthsocial.com
-192.3.233.253 truthsocial.com
-192.255.159.240 usher.ttvnw.net
-192.255.159.241 usher.ttvnw.net
-192.255.159.240 gql.twitch.tv
-192.255.159.241 gql.twitch.tv
-192.255.159.240 ultimaker.com
-192.255.159.241 ultimaker.com
-107.175.76.134 unscreen.com
-192.255.159.240 unscreen.com
-107.175.76.134 wbagora.com
-192.255.159.240 metallica-api.wbagora.com wbagora.com
-192.255.159.241 metallica-api.wbagora.com
-107.175.76.134 account.wbgames.com wbgames.com
-192.255.159.241 wbgames.com
-192.3.233.253 account.wbgames.com
-192.255.159.240 upsx.weather.com weather.com
-192.255.159.241 weather.com
-192.3.233.253 upsx.weather.com
-192.255.159.240 cdn.web-platform.io
-192.255.159.241 cdn.web-platform.io
-107.175.76.134 whimsical.com
-192.3.233.253 whimsical.com
-107.175.76.134 windguru.cz
-192.255.159.240 windguru.cz
-192.255.159.241 marketplace.windsurf.com windsurf.com
-192.3.233.253 marketplace.windsurf.com windsurf.com
-107.175.76.134 wise.com
-192.3.233.253 wise.com
-192.255.159.240 stitch.withgoogle.com
-192.255.159.241 aitestkitchen.withgoogle.com stitch.withgoogle.com
-192.3.233.253 aitestkitchen.withgoogle.com
-107.175.76.134 users.wix.com
-192.255.159.241 users.wix.com
-107.175.76.134 wunderground.com
-192.3.233.253 wunderground.com
-107.175.76.134 accounts.x.ai grok.x.com x.ai
-192.255.159.240 accounts.x.ai console.x.ai grok.x.com
-192.255.159.241 console.x.ai
-192.3.233.253 x.ai
-107.175.76.134 xboxdesignlab.xbox.com
-192.255.159.240 xboxdesignlab.xbox.com
-107.175.76.134 xgpuwebf2p.gssv-play-prod.xboxlive.com xsts.auth.xboxlive.com
-192.255.159.240 xgpuweb.gssv-play-prod.xboxlive.com xgpuwebf2p.gssv-play-prod.xboxlive.com
-192.3.233.253 xgpuweb.gssv-play-prod.xboxlive.com xsts.auth.xboxlive.com
-107.175.76.134 support.xerox.com www.support.xerox.com
-192.255.159.240 www.support.xerox.com xerox.com
-192.255.159.241 accountmanagement.services.xerox.com support.xerox.com
-192.3.233.253 accountmanagement.services.xerox.com xerox.com
-192.255.159.241 xiaomi.eu
-192.3.233.253 xiaomi.eu
-192.255.159.241 yeggi.com
-192.3.233.253 yeggi.com
-107.175.76.134 zapier.com
-192.255.159.240 zapier-deployment.com
-192.255.159.241 zapier.com
-192.3.233.253 zapier-deployment.com
-107.175.76.134 app.zerossl.com
-192.3.233.253 app.zerossl.com
+143.20.64.192 aave.com
+5.175.161.3 aave.com
+143.20.64.192 adobe.io
+5.175.161.3 adobe.io
+143.20.64.192 affinity.studio
+37.221.93.128 affinity.studio
+143.20.64.192 amd.com
+37.221.93.128 login.amd.com
+5.175.161.3 login.amd.com
+5.175.161.40 amd.com
+31.25.239.132 analog.com
+5.175.161.40 analog.com
+31.25.239.132 anthropic.com console.anthropic.com
+37.221.93.128 anthropic.com api.anthropic.com
+45.13.237.213 api.anthropic.com
+5.175.161.3 console.anthropic.com
+31.25.239.132 web.archive.org
+45.13.237.213 web.archive.org
+37.221.93.128 arduino.cc
+37.221.93.141 arduino.cc
+143.20.64.192 marketplace.atlassian.com
+31.25.239.132 atlassian.com
+45.13.237.213 atlassian.com marketplace.atlassian.com
+37.221.93.128 ws.audioscrobbler.com
+5.175.161.40 ws.audioscrobbler.com
+143.20.64.192 accounts.autodesk.com autodesk.com damassets.autodesk.net efulfillment.autodesk.com www.autodesk.com
+31.25.239.132 autodesk.net
+37.221.93.128 autodesk.net dl.appstreaming.autodesk.com
+37.221.93.141 damassets.autodesk.net
+45.13.237.213 dl.appstreaming.autodesk.com
+5.175.161.3 autodesk.com efulfillment.autodesk.com
+5.175.161.40 accounts.autodesk.com www.autodesk.com
+45.13.237.213 avast.com
+5.175.161.3 avast.ru
+5.175.161.40 avast.com avast.ru
+37.221.93.141 badoo.app badoo.com
+5.175.161.3 badoo.app
+5.175.161.40 badoo.com
+45.13.237.213 badoocdn.com
+5.175.161.40 badoocdn.com
+45.13.237.213 basecamp.com
+5.175.161.3 basecamp.com
+31.25.239.132 basecampapi.com
+37.221.93.128 3.basecampapi.com basecampapi.com
+37.221.93.141 3.basecampapi.com
+37.221.93.141 bestbuy.com
+45.13.237.213 bestbuy.com
+31.25.239.132 sydney.bing.com
+37.221.93.128 rewards.bing.com
+37.221.93.141 sydney.bing.com
+45.13.237.213 edgeservices.bing.com
+5.175.161.40 edgeservices.bing.com rewards.bing.com
+37.221.93.128 ai-chat.bsg.brave.com brave.com
+5.175.161.3 brave.com
+5.175.161.40 ai-chat.bsg.brave.com
+5.175.161.3 game-assets.brawlstarsgame.com
+5.175.161.40 game-assets.brawlstarsgame.com
+45.13.237.213 profile.broadcom.com
+5.175.161.40 profile.broadcom.com
+31.25.239.132 buf.build
+45.13.237.213 buf.build
+31.25.239.132 bumble.com
+37.221.93.141 bumble.com
+37.221.93.128 buymeacoffee.com
+5.175.161.40 buymeacoffee.com
+143.20.64.192 content-management-files.canva.com
+31.25.239.132 static.canva.com www.canva.com
+37.221.93.128 content-management-files.canva.com static.canva.com www.canva.com
+45.13.237.213 canva-apps.com canva.com canva.dev
+5.175.161.3 canva-apps.com
+5.175.161.40 canva.com canva.dev
+37.221.93.128 capcut.com
+37.221.93.141 capcut.com
+143.20.64.192 chatgpt.com webrtc.chatgpt.com
+31.25.239.132 webrtc.chatgpt.com
+37.221.93.128 sora.chatgpt.com
+37.221.93.141 operator.chatgpt.com
+45.13.237.213 ab.chatgpt.com
+5.175.161.3 ab.chatgpt.com chatgpt.com operator.chatgpt.com
+5.175.161.40 sora.chatgpt.com
+143.20.64.192 cici.com
+5.175.161.40 cici.com
+143.20.64.192 game-assets.clashofclans.com
+45.13.237.213 game-assets.clashofclans.com
+143.20.64.192 game-assets.clashroyaleapp.com
+45.13.237.213 game-assets.clashroyaleapp.com
+37.221.93.128 claude.ai claude.com
+37.221.93.141 claude.ai
+45.13.237.213 claude.com
+5.175.161.3 a.claude.ai platform.claude.com
+5.175.161.40 a.claude.ai platform.claude.com
+37.221.93.141 claudemcpclient.com
+45.13.237.213 claudemcpclient.com
+37.221.93.128 claudeusercontent.com
+45.13.237.213 claudeusercontent.com
+5.175.161.3 clickup.com
+5.175.161.40 clickup.com
+143.20.64.192 inference.codeium.com unleash.codeium.com
+31.25.239.132 server.codeium.com web-backend.codeium.com windsurf-telemetry.codeium.com
+37.221.93.128 inference.codeium.com windsurf-stable.codeium.com windsurf-telemetry.codeium.com
+37.221.93.141 codeium.com web-backend.codeium.com
+45.13.237.213 windsurf-stable.codeium.com
+5.175.161.3 server.codeium.com
+5.175.161.40 codeium.com unleash.codeium.com
+37.221.93.141 coreweave.com
+5.175.161.40 coreweave.com
+37.221.93.141 www3.corsair.com
+5.175.161.3 corsair.com www3.corsair.com
+5.175.161.40 corsair.com
+37.221.93.141 crunchyroll.com
+45.13.237.213 crunchyroll.com
+143.20.64.192 cursor-cdn.com
+45.13.237.213 cursor-cdn.com
+143.20.64.192 api-free.deepl.com backend.deepl.com checkout.www.deepl.com ott.deepl.com voice-proxy.www.deepl.com
+31.25.239.132 auth.deepl.com clearance.deepl.com deepl.com ott.deepl.com s.deepl.com shield.deepl.com w.deepl.com
+37.221.93.128 api-free.deepl.com dict.deepl.com gtm.deepl.com ita-free.app.deepl.com ita-free.www.deepl.com oneshot-free.www.deepl.com www2.deepl.com
+37.221.93.141 deepl.com errortracking.deepl.com experimentation.deepl.com ita-free.app.deepl.com shield.deepl.com write-free.www.deepl.com www.deepl.com
+45.13.237.213 auth.deepl.com clearance.deepl.com experimentation-grpc.deepl.com gtm.deepl.com login-wall.deepl.com oneshot-free.www.deepl.com write-free.www.deepl.com
+5.175.161.3 backend.deepl.com errortracking.deepl.com experimentation.deepl.com login-wall.deepl.com w.deepl.com
+5.175.161.40 checkout.www.deepl.com dict.deepl.com experimentation-grpc.deepl.com ita-free.www.deepl.com s.deepl.com voice-proxy.www.deepl.com www.deepl.com www2.deepl.com
+143.20.64.192 payment.deezer.com www.deezer.com
+31.25.239.132 payment.deezer.com
+37.221.93.128 deezer.com
+45.13.237.213 deezer.com
+5.175.161.40 www.deezer.com
+143.20.64.192 www.dell.com
+37.221.93.141 dl.dell.com www.dell.com
+45.13.237.213 dell.com
+5.175.161.3 dell.com dl.dell.com
+143.20.64.192 dellcdn.com
+31.25.239.132 afcs.dellcdn.com
+45.13.237.213 dellcdn.com
+5.175.161.40 afcs.dellcdn.com
+37.221.93.128 designify.com
+37.221.93.141 designify.com
+37.221.93.141 digikey.com
+45.13.237.213 digikey.com
+31.25.239.132 digikeyassets.com
+37.221.93.141 digikeyassets.com
+37.221.93.128 dtm8.dinamicagenerale.com
+5.175.161.40 dtm8.dinamicagenerale.com
+31.25.239.132 dola.com
+45.13.237.213 dola.com
+143.20.64.192 www.dyson.com
+37.221.93.128 dyson.de
+37.221.93.141 dyson.se
+45.13.237.213 dyson.com
+5.175.161.3 dyson.com dyson.de
+5.175.161.40 dyson.se www.dyson.com
+143.20.64.192 api.elevenlabs.io elevenlabs.io help.elevenlabs.io
+31.25.239.132 api.elevenlabs.io api.us.elevenlabs.io
+37.221.93.128 help.elevenlabs.io
+5.175.161.40 api.us.elevenlabs.io elevenlabs.io
+37.221.93.128 elevenreader.io
+37.221.93.141 elevenreader.io
+143.20.64.192 marketplace.elgato.com
+31.25.239.132 www.elgato.com
+37.221.93.128 elgato.com
+45.13.237.213 elgato.com www.elgato.com
+5.175.161.3 marketplace.elgato.com
+37.221.93.128 eneba.com
+5.175.161.3 eneba.com
+37.221.93.128 enscape3d.com
+37.221.93.141 enscape3d.com
+143.20.64.192 f00.esfr.pl
+5.175.161.40 f00.esfr.pl
+37.221.93.128 etsy.com
+45.13.237.213 etsy.com
+143.20.64.192 euro.com.pl
+5.175.161.3 euro.com.pl
+37.221.93.128 evike.com
+5.175.161.3 evike.com
+31.25.239.132 octanorm.expo.shop
+5.175.161.3 octanorm.expo.shop
+31.25.239.132 api.fitbit.com
+5.175.161.40 api.fitbit.com
+143.20.64.192 formula1.com
+45.13.237.213 formula1.com
+37.221.93.128 framer.com
+45.13.237.213 framer.com
+37.221.93.141 g2a.com
+5.175.161.3 g2a.com
+37.221.93.141 game8.co
+45.13.237.213 game8.co
+31.25.239.132 gamestop.com
+5.175.161.40 gamestop.com
+143.20.64.192 genspark.ai
+5.175.161.3 genspark.ai
+143.20.64.192 lookerstudio.google.com notebooklm.google.com
+31.25.239.132 alkalimakersuite-pa.clients6.google.com discuss.ai.google.dev flow.google.com jules.google.com webchannel-alkalimakersuite-pa.clients6.google.com
+37.221.93.128 flow.google.com jules.google.com
+37.221.93.141 alkalimakersuite-pa.clients6.google.com fitbit.google.com lookerstudio.google.com notebook.google.com notebooklm.google.com
+45.13.237.213 aistudio.google.com bard.google.com gemini.google.com geminiweb-pa.clients6.google.com notebook.google.com webchannel-alkalimakersuite-pa.clients6.google.com
+5.175.161.3 bard.google.com discuss.ai.google.dev fitbit.google.com gemini.google.com
+5.175.161.40 aistudio.google.com geminiweb-pa.clients6.google.com
+143.20.64.192 aisandbox-pa.googleapis.com
+31.25.239.132 assistant-s3-pa.googleapis.com proactivebackend-pa.googleapis.com
+37.221.93.128 aisandbox-pa.googleapis.com fitbit-pa.googleapis.com
+37.221.93.141 assistant-s3-pa.googleapis.com fitbit-pa.googleapis.com fitbitvestibuleshim-pa.googleapis.com
+45.13.237.213 fitbitvestibuleshim-pa.googleapis.com proactivebackend-pa.googleapis.com
+5.175.161.3 generativelanguage.googleapis.com robinfrontend-pa.googleapis.com
+5.175.161.40 generativelanguage.googleapis.com robinfrontend-pa.googleapis.com
+143.20.64.192 grok.com
+37.221.93.141 assets.grok.com grok.com
+45.13.237.213 assets.grok.com
+31.25.239.132 console.groq.com
+37.221.93.141 console.groq.com
+31.25.239.132 guidedhacking.com
+5.175.161.40 guidedhacking.com
+31.25.239.132 guilded.gg
+5.175.161.40 guilded.gg
+45.13.237.213 hume.ai
+5.175.161.40 hume.ai
+31.25.239.132 ikea.com
+5.175.161.3 ikea.com
+37.221.93.128 api.imgur.com
+45.13.237.213 api.imgur.com
+31.25.239.132 indeed.com
+5.175.161.40 indeed.com
+143.20.64.192 intel.com www.intel.com
+31.25.239.132 intel.se
+37.221.93.128 intel.com intel.de intel.se
+37.221.93.141 www.intel.com
+5.175.161.40 intel.de
+31.25.239.132 iperf3serverlist.net
+37.221.93.141 iperf3serverlist.net
+143.20.64.192 datalore.jetbrains.com
+31.25.239.132 account.jetbrains.com datalore.jetbrains.com
+37.221.93.128 jetbrains.com youtrack.jetbrains.com
+37.221.93.141 api.jetbrains.ai
+45.13.237.213 account.jetbrains.com download.jetbrains.com jetbrains.com
+5.175.161.3 jetbrains.space plugins.jetbrains.com
+5.175.161.40 api.jetbrains.ai download.jetbrains.com jetbrains.space plugins.jetbrains.com youtrack.jetbrains.com
+37.221.93.128 kaleido.ai
+45.13.237.213 kaleido.ai
+143.20.64.192 labs.google
+37.221.93.128 labs.google
+31.25.239.132 last.fm
+37.221.93.141 last.fm
+31.25.239.132 lego.com
+37.221.93.141 lego.com
+143.20.64.192 linear.app public.linear.app s.linear.app
+31.25.239.132 client-api.linear.app uploads.linear.app
+37.221.93.128 constellation.linear.app static.linear.app
+37.221.93.141 s.linear.app
+45.13.237.213 client-api.linear.app constellation.linear.app static.linear.app
+5.175.161.3 linear.app public.linear.app uploads.linear.app
+31.25.239.132 linguee.com
+5.175.161.40 linguee.com
+31.25.239.132 m3u.in
+5.175.161.40 m3u.in
+143.20.64.192 make.com
+37.221.93.141 make.com
+37.221.93.141 makita.co.nz
+45.13.237.213 makita.co.nz
+143.20.64.192 makitalatinamerica.com
+37.221.93.128 makitalatinamerica.com
+31.25.239.132 malwarebytes.com
+37.221.93.128 malwarebytes.com
+37.221.93.141 downloads.malwarebytes.com
+45.13.237.213 downloads.malwarebytes.com
+143.20.64.192 api.manus.im
+37.221.93.128 manus.im
+45.13.237.213 api.manus.im
+5.175.161.40 manus.im
+37.221.93.128 manybooks.net
+45.13.237.213 manybooks.net
+37.221.93.128 api16-normal-alisg.mchost.guru
+37.221.93.141 trae-api-sg.mchost.guru
+45.13.237.213 trae-api-sg.mchost.guru
+5.175.161.3 api16-normal-alisg.mchost.guru
+37.221.93.141 mediaexpert.pl
+5.175.161.3 mediaexpert.pl
+37.221.93.128 mediamarkt.pl
+5.175.161.3 mediamarkt.pl
+143.20.64.192 meta.ai
+37.221.93.128 meta.ai
+45.13.237.213 microcenter.com
+5.175.161.40 microcenter.com
+5.175.161.3 microchip.com
+5.175.161.40 microchip.com
+37.221.93.128 copilot.microsoft.com designer.microsoft.com
+37.221.93.141 copilot.microsoft.com designer.microsoft.com
+143.20.64.192 dr.miromind.ai
+37.221.93.128 dr.miromind.ai
+5.175.161.3 cms-images.mmst.eu
+5.175.161.40 cms-images.mmst.eu
+45.13.237.213 game.mocogame.com
+5.175.161.3 game.mocogame.com
+37.221.93.128 img.modivo.cloud
+45.13.237.213 img.modivo.cloud modivo.pl
+5.175.161.3 modivo.pl
+31.25.239.132 cloud.mongodb.com
+37.221.93.128 mongodb.com
+37.221.93.141 account.mongodb.com
+45.13.237.213 cloud.mongodb.com mongodb.com
+5.175.161.40 account.mongodb.com
+31.25.239.132 monica.im
+37.221.93.141 monica.im
+143.20.64.192 mouser.com
+45.13.237.213 mouser.com
+31.25.239.132 myjetbrains.com
+37.221.93.141 myjetbrains.com
+143.20.64.192 app.n8n.cloud
+31.25.239.132 app.n8n.cloud n8n.cloud
+45.13.237.213 n8n.cloud
+37.221.93.128 naukimg.com
+37.221.93.141 static.naukimg.com
+5.175.161.3 static.naukimg.com
+5.175.161.40 naukimg.com
+37.221.93.128 naukri.com
+37.221.93.141 naukri.com
+143.20.64.192 downloads.ndi.tv ndi.tv
+31.25.239.132 ndi.tv
+5.175.161.40 downloads.ndi.tv
+143.20.64.192 console.neon.tech
+37.221.93.128 console.neon.tech
+37.221.93.128 netapp.com
+5.175.161.3 netapp.com
+143.20.64.192 app.notion.com notion.com
+31.25.239.132 notion.so www.notion.so
+37.221.93.128 app.notion.com www.notion.so
+37.221.93.141 calendar.notion.so
+45.13.237.213 calendar.notion.so
+5.175.161.40 notion.com notion.so
+31.25.239.132 developer.nvidia.com
+5.175.161.3 developer.nvidia.com
+143.20.64.192 cdn.oaistatic.com
+31.25.239.132 cdn.oaistatic.com oaistatic.com
+37.221.93.141 oaistatic.com
+31.25.239.132 sdmntpritalynorth.oaiusercontent.com sdmntprpolandcentral.oaiusercontent.com
+37.221.93.128 sdmntprnortheu.oaiusercontent.com
+37.221.93.141 sdmntprukwest.oaiusercontent.com
+45.13.237.213 files.oaiusercontent.com sdmntpritalynorth.oaiusercontent.com sdmntprnortheu.oaiusercontent.com sdmntprpolandcentral.oaiusercontent.com sdmntprukwest.oaiusercontent.com
+5.175.161.3 files.oaiusercontent.com oaiusercontent.com
+5.175.161.40 oaiusercontent.com
+31.25.239.132 octanorm.com
+5.175.161.40 octanorm.com
+37.221.93.128 geolocation.onetrust.com
+37.221.93.141 geolocation.onetrust.com
+143.20.64.192 android.chat.openai.com chat.openai.com ios.chat.openai.com
+31.25.239.132 api.openai.com auth0.openai.com videos.openai.com
+37.221.93.128 auth.openai.com developers.openai.com openai.com
+37.221.93.141 android.chat.openai.com auth0.openai.com chat.openai.com
+45.13.237.213 api.openai.com cdn.platform.openai.com platform.openai.com videos.openai.com
+5.175.161.3 cdn.platform.openai.com developers.openai.com ios.chat.openai.com openai.com tcr9i.chat.openai.com
+5.175.161.40 auth.openai.com platform.openai.com tcr9i.chat.openai.com
+143.20.64.192 ciscobinary.openh264.org
+37.221.93.128 ciscobinary.openh264.org
+143.20.64.192 openrouter.ai
+31.25.239.132 openrouter.ai
+143.20.64.192 cloud.oracle.com oracle.com
+37.221.93.128 cloud.oracle.com
+5.175.161.3 oracle.com
+143.20.64.192 padi.com
+5.175.161.40 padi.com
+37.221.93.128 pandasecurity.com
+37.221.93.141 pandasecurity.com
+143.20.64.192 builds.parsec.app
+37.221.93.128 builds.parsec.app
+45.13.237.213 pcmag.com
+5.175.161.40 pcmag.com
+37.221.93.141 pi.ai
+5.175.161.40 pi.ai
+45.13.237.213 o.pki.goog
+5.175.161.40 o.pki.goog
+31.25.239.132 eu.posthog.com
+5.175.161.40 eu.posthog.com
+31.25.239.132 powertoolsuk.co.uk
+5.175.161.3 powertoolsuk.co.uk
+31.25.239.132 promods.net
+5.175.161.3 promods.net
+143.20.64.192 pump.fun swap-api.pump.fun
+31.25.239.132 images.pump.fun
+37.221.93.128 pump.fun
+37.221.93.141 frontend-api-v3.pump.fun
+45.13.237.213 frontend-api-v3.pump.fun
+5.175.161.3 images.pump.fun
+5.175.161.40 swap-api.pump.fun
+143.20.64.192 qoder.com
+31.25.239.132 qoder.com
+5.175.161.3 anthropic.qualtrics.com
+5.175.161.40 anthropic.qualtrics.com
+45.13.237.213 www.qwant.com
+5.175.161.3 qwant.com www.qwant.com
+5.175.161.40 qwant.com
+31.25.239.132 remove.bg
+5.175.161.3 remove.bg
+31.25.239.132 app.reve.com
+45.13.237.213 reve.art reve.com
+5.175.161.3 app.reve.com reve.com
+5.175.161.40 reve.art
+143.20.64.192 romsgames.net
+31.25.239.132 romsgames.net
+143.20.64.192 blogs.sap.com
+5.175.161.3 blogs.sap.com
+143.20.64.192 scribd.com
+5.175.161.40 scribd.com
+31.25.239.132 se.com
+5.175.161.40 se.com
+37.221.93.141 securitytrails.com
+45.13.237.213 securitytrails.com
+37.221.93.128 singlekey-id.com
+5.175.161.3 singlekey-id.com
+143.20.64.192 3dwarehouse.sketchup.com
+37.221.93.128 sketchup.com
+45.13.237.213 extensions.sketchup.com sketchup.com
+5.175.161.3 3dwarehouse.sketchup.com
+5.175.161.40 extensions.sketchup.com
+143.20.64.192 analytics.spotify.com api-partner.spotify.com auth.spotify.com crashdump.spotify.com desktop.spotify.com exp.wg.spotify.com gae2-spclient.spotify.com metrics.spotify.com pixel.spotify.com spclient.spotify.com spotify.com xpui.app.spotify.com
+31.25.239.132 account.spotify.com analytics.spotify.com ap-gue1.spotify.com ap.spotify.com api.spotify.com client.spotify.com crashdump.spotify.com dealer.spotify.com gew1-spclient.spotify.com guc3-dealer.g2.spotify.com guc3-spclient.spotify.com gue1-spclient.spotify.com image-upload.spotify.com log.spotify.com www.spotify.com
+37.221.93.128 account.spotify.com ap-gew1.spotify.com ap-gue1.spotify.com ap.spotify.com apresolve.spotify.com auth.spotify.com content.spotify.com dealer-wg.spotify.com edge-web.dual-gslb.spotify.com gew1-dealer.g2.spotify.com pixel-static.spotify.com pixel.spotify.com
+37.221.93.141 accounts.spotify.com aet.spotify.com ap-gew4.spotify.com ap-sto3.spotify.com connect.spotify.com gce.spotify.com gue1-dealer.g2.spotify.com gue1-spclient.spotify.com login5.spotify.com xpui.app.spotify.com
+45.13.237.213 accounts.spotify.com aet.spotify.com ap-gae2.spotify.com ap-gew1.spotify.com ap-guc3.spotify.com apresolve.spotify.com clienttoken.spotify.com dealer-wg.spotify.com desktop.spotify.com login.app.spotify.com login.spotify.com login5.spotify.com metrics.spotify.com web-partner.spotify.com www.spotify.com
+5.175.161.3 ap-sto3.spotify.com api-partner.spotify.com connect.spotify.com gae2-spclient.spotify.com gce.spotify.com gew1-dealer.g2.spotify.com gew1-dealer.spotify.com gew1-spclient.spotify.com gnl-spclient.spotify.com guc3-dealer.g2.spotify.com guc3-spclient.spotify.com gue1-dealer.g2.spotify.com log.spotify.com logger.spotify.com login.spotify.com spclient.wg.spotify.com spotify.com web-partner.spotify.com
+5.175.161.40 ap-gae2.spotify.com ap-gew4.spotify.com ap-guc3.spotify.com api.spotify.com client.spotify.com clienttoken.spotify.com content.spotify.com dealer.spotify.com edge-web.dual-gslb.spotify.com exp.wg.spotify.com gew1-dealer.spotify.com gnl-spclient.spotify.com image-upload.spotify.com logger.spotify.com login.app.spotify.com pixel-static.spotify.com spclient.spotify.com spclient.wg.spotify.com
+31.25.239.132 squareup.com
+37.221.93.128 api.squareup.com
+37.221.93.141 api-global.squareup.com squareup.com
+45.13.237.213 api.squareup.com
+5.175.161.40 api-global.squareup.com
+45.13.237.213 strava.com
+5.175.161.3 strava.com
+143.20.64.192 cdn.id.supercell.com
+31.25.239.132 cdn.id.supercell.com
+45.13.237.213 clashofclans.inbox.supercell.com security.id.supercell.com store.supercell.com
+5.175.161.3 accounts.supercell.com
+5.175.161.40 accounts.supercell.com clashofclans.inbox.supercell.com security.id.supercell.com store.supercell.com
+31.25.239.132 superpharm.eu
+37.221.93.141 static.superpharm.eu
+45.13.237.213 superpharm.eu superpharm.pl
+5.175.161.3 static.superpharm.eu
+5.175.161.40 superpharm.pl
+37.221.93.141 tableau.com
+5.175.161.40 tableau.com
+143.20.64.192 controlplane.tailscale.com
+5.175.161.3 controlplane.tailscale.com
+143.20.64.192 download.teamviewer.com
+31.25.239.132 download.teamviewer.com
+45.13.237.213 ti.com
+5.175.161.3 ti.com
+31.25.239.132 api-sg-central.trae.ai api.trae.ai
+37.221.93.128 api-sg-central.trae.ai
+5.175.161.3 api.trae.ai
+31.25.239.132 tria.ge
+45.13.237.213 tria.ge
+37.221.93.128 trueachievements.com
+5.175.161.3 trueachievements.com
+37.221.93.128 truthsocial.com
+37.221.93.141 truthsocial.com
+5.175.161.3 static-assets-1.truthsocial.com
+5.175.161.40 static-assets-1.truthsocial.com
+37.221.93.141 usher.ttvnw.net
+5.175.161.3 usher.ttvnw.net
+143.20.64.192 gql.twitch.tv
+5.175.161.40 gql.twitch.tv
+31.25.239.132 ultimaker.com
+37.221.93.128 ultimaker.com
+31.25.239.132 unscreen.com
+37.221.93.128 unscreen.com
+143.20.64.192 metallica-api.wbagora.com wbagora.com
+37.221.93.128 metallica-api.wbagora.com
+5.175.161.40 wbagora.com
+143.20.64.192 account.wbgames.com
+31.25.239.132 wbgames.com
+45.13.237.213 wbgames.com
+5.175.161.40 account.wbgames.com
+31.25.239.132 upsx.weather.com
+37.221.93.128 upsx.weather.com weather.com
+45.13.237.213 weather.com
+37.221.93.128 cdn.web-platform.io
+37.221.93.141 cdn.web-platform.io
+143.20.64.192 whimsical.com
+31.25.239.132 whimsical.com
+31.25.239.132 windguru.cz
+5.175.161.40 windguru.cz
+31.25.239.132 marketplace.windsurf.com windsurf.com
+45.13.237.213 marketplace.windsurf.com windsurf.com
+31.25.239.132 wise.com
+37.221.93.128 wise.com
+31.25.239.132 aitestkitchen.withgoogle.com
+45.13.237.213 stitch.withgoogle.com
+5.175.161.3 stitch.withgoogle.com
+5.175.161.40 aitestkitchen.withgoogle.com
+5.175.161.3 users.wix.com
+5.175.161.40 users.wix.com
+31.25.239.132 wunderground.com
+37.221.93.128 wunderground.com
+143.20.64.192 console.x.ai grok.x.com
+31.25.239.132 grok.x.com
+37.221.93.128 console.x.ai
+37.221.93.141 accounts.x.ai
+45.13.237.213 x.ai
+5.175.161.40 accounts.x.ai x.ai
+143.20.64.192 xboxdesignlab.xbox.com
+37.221.93.128 xboxdesignlab.xbox.com
+143.20.64.192 xgpuweb.gssv-play-prod.xboxlive.com
+31.25.239.132 xgpuweb.gssv-play-prod.xboxlive.com xsts.auth.xboxlive.com
+37.221.93.141 xgpuwebf2p.gssv-play-prod.xboxlive.com xsts.auth.xboxlive.com
+5.175.161.40 xgpuwebf2p.gssv-play-prod.xboxlive.com
+143.20.64.192 accountmanagement.services.xerox.com www.support.xerox.com xerox.com
+31.25.239.132 support.xerox.com
+45.13.237.213 accountmanagement.services.xerox.com support.xerox.com www.support.xerox.com xerox.com
+37.221.93.141 xiaomi.eu
+5.175.161.40 xiaomi.eu
+143.20.64.192 yeggi.com
+31.25.239.132 yeggi.com
+143.20.64.192 zapier.com
+37.221.93.141 zapier-deployment.com zapier.com
+45.13.237.213 zapier-deployment.com
+45.13.237.213 app.zerossl.com
+5.175.161.40 app.zerossl.com
