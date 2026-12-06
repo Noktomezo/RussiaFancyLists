@@ -163,12 +163,15 @@
 ||netflix.com^$dnsrewrite=NOERROR;A;191.217.212.117
 ||netflix.net^$dnsrewrite=NOERROR;A;191.217.212.117
 ||nflxext.com^$dnsrewrite=NOERROR;A;191.217.212.117
+||nflximg.com^$dnsrewrite=NOERROR;A;191.217.212.117
+||nflximg.net^$dnsrewrite=NOERROR;A;191.217.212.117
+||nflxsearch.net^$dnsrewrite=NOERROR;A;191.217.212.117
+||nflxso.net^$dnsrewrite=NOERROR;A;191.217.212.117
+||nflxvideo.net^$dnsrewrite=NOERROR;A;191.217.212.117
 ||developer.nvidia.com^$dnsrewrite=NOERROR;A;191.217.212.117
 ||install.launcher.omniverse.nvidia.com^$dnsrewrite=NOERROR;A;191.217.212.117
 ||cdn.oaistatic.com^$dnsrewrite=NOERROR;A;191.217.212.117
-||oaistatic.com^$dnsrewrite=NOERROR;A;191.217.212.117
 ||files.oaiusercontent.com^$dnsrewrite=NOERROR;A;191.217.212.117
-||oaiusercontent.com^$dnsrewrite=NOERROR;A;191.217.212.117
 ||sdmntpritalynorth.oaiusercontent.com^$dnsrewrite=NOERROR;A;191.217.212.117
 ||sdmntprnortheu.oaiusercontent.com^$dnsrewrite=NOERROR;A;191.217.212.117
 ||sdmntprpolandcentral.oaiusercontent.com^$dnsrewrite=NOERROR;A;191.217.212.117
