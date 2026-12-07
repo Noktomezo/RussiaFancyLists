@@ -114,6 +114,7 @@
 ||rewards.bing.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||sydney.bing.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||game-assets.brawlstarsgame.com^$dnsrewrite=NOERROR;A;217.60.179.6
+||game-assets.brawlstarsgame.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||content-management-files.canva.com^$dnsrewrite=NOERROR;A;217.60.179.6
 ||static.canva.com^$dnsrewrite=NOERROR;A;217.60.179.6
 ||www.canva.com^$dnsrewrite=NOERROR;A;217.60.179.6
@@ -132,7 +133,9 @@
 ||sora.chatgpt.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||webrtc.chatgpt.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||game-assets.clashofclans.com^$dnsrewrite=NOERROR;A;217.60.179.6
+||game-assets.clashofclans.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||game-assets.clashroyaleapp.com^$dnsrewrite=NOERROR;A;217.60.179.6
+||game-assets.clashroyaleapp.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||a.claude.ai^$dnsrewrite=NOERROR;A;217.60.179.6
 ||claude.ai^$dnsrewrite=NOERROR;A;217.60.179.6
 ||platform.claude.com^$dnsrewrite=NOERROR;A;217.60.179.6
@@ -174,6 +177,7 @@
 ||gtm.deepl.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||ita-free.app.deepl.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||ita-free.www.deepl.com^$dnsrewrite=NOERROR;A;48.102.233.174
+||login-wall.deepl.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||oneshot-free.www.deepl.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||ott.deepl.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||s.deepl.com^$dnsrewrite=NOERROR;A;48.102.233.174
@@ -193,7 +197,6 @@
 ||www.dyson.com^$dnsrewrite=NOERROR;A;217.60.179.6
 ||www.dyson.fr^$dnsrewrite=NOERROR;A;217.60.179.6
 ||dyson.com^$dnsrewrite=NOERROR;A;48.102.233.174
-||dyson.fr^$dnsrewrite=NOERROR;A;48.102.233.174
 ||www.dyson.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||www.dyson.fr^$dnsrewrite=NOERROR;A;48.102.233.174
 ||api.elevenlabs.io^$dnsrewrite=NOERROR;A;217.60.179.6
@@ -201,12 +204,12 @@
 ||elevenlabs.io^$dnsrewrite=NOERROR;A;217.60.179.6
 ||help.elevenlabs.io^$dnsrewrite=NOERROR;A;217.60.179.6
 ||api.elevenlabs.io^$dnsrewrite=NOERROR;A;48.102.233.174
-||api.us.elevenlabs.io^$dnsrewrite=NOERROR;A;48.102.233.174
 ||elevenlabs.io^$dnsrewrite=NOERROR;A;48.102.233.174
 ||help.elevenlabs.io^$dnsrewrite=NOERROR;A;48.102.233.174
 ||elevenreader.io^$dnsrewrite=NOERROR;A;217.60.179.6
 ||elevenreader.io^$dnsrewrite=NOERROR;A;48.102.233.174
 ||api.fitbit.com^$dnsrewrite=NOERROR;A;48.102.233.174
+||aistudio.google.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||alkalimakersuite-pa.clients6.google.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||fitbit.google.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||flow.google.com^$dnsrewrite=NOERROR;A;48.102.233.174
@@ -216,7 +219,7 @@
 ||notebook.google.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||notebooklm.google.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||webchannel-alkalimakersuite-pa.clients6.google.com^$dnsrewrite=NOERROR;A;48.102.233.174
-||assistant-s3-pa.googleapis.com^$dnsrewrite=NOERROR;A;48.102.233.174
+||aisandbox-pa.googleapis.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||fitbit-pa.googleapis.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||fitbitvestibuleshim-pa.googleapis.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||generativelanguage.googleapis.com^$dnsrewrite=NOERROR;A;48.102.233.174
@@ -224,7 +227,6 @@
 ||robinfrontend-pa.googleapis.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||assets.grok.com^$dnsrewrite=NOERROR;A;217.60.179.6
 ||grok.com^$dnsrewrite=NOERROR;A;217.60.179.6
-||assets.grok.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||grok.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||hybrid-analysis.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||api.imgur.com^$dnsrewrite=NOERROR;A;217.60.179.6
@@ -254,12 +256,12 @@
 ||public.linear.app^$dnsrewrite=NOERROR;A;48.102.233.174
 ||s.linear.app^$dnsrewrite=NOERROR;A;48.102.233.174
 ||static.linear.app^$dnsrewrite=NOERROR;A;48.102.233.174
+||uploads.linear.app^$dnsrewrite=NOERROR;A;48.102.233.174
 ||copilot.microsoft.com^$dnsrewrite=NOERROR;A;217.60.179.6
 ||copilot.microsoft.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||app.notion.com^$dnsrewrite=NOERROR;A;217.60.179.6
 ||calendar.notion.so^$dnsrewrite=NOERROR;A;217.60.179.6
 ||www.notion.so^$dnsrewrite=NOERROR;A;217.60.179.6
-||app.notion.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||calendar.notion.so^$dnsrewrite=NOERROR;A;48.102.233.174
 ||notion.so^$dnsrewrite=NOERROR;A;48.102.233.174
 ||www.notion.so^$dnsrewrite=NOERROR;A;48.102.233.174
@@ -302,6 +304,7 @@
 ||openai.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||platform.openai.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||tcr9i.chat.openai.com^$dnsrewrite=NOERROR;A;48.102.233.174
+||videos.openai.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||builds.parsec.app^$dnsrewrite=NOERROR;A;217.60.179.6
 ||builds.parsec.app^$dnsrewrite=NOERROR;A;48.102.233.174
 ||patreon.com^$dnsrewrite=NOERROR;A;217.60.179.6
@@ -331,7 +334,6 @@
 ||ap.spotify.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||api-partner.spotify.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||api.spotify.com^$dnsrewrite=NOERROR;A;48.102.233.174
-||apresolve.spotify.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||auth.spotify.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||client.spotify.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||clienttoken.spotify.com^$dnsrewrite=NOERROR;A;48.102.233.174
@@ -343,6 +345,7 @@
 ||desktop.spotify.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||edge-web.dual-gslb.spotify.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||exp.wg.spotify.com^$dnsrewrite=NOERROR;A;48.102.233.174
+||gae2-spclient.spotify.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||gce.spotify.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||gew1-dealer.g2.spotify.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||gew1-dealer.spotify.com^$dnsrewrite=NOERROR;A;48.102.233.174
@@ -355,6 +358,9 @@
 ||image-upload.spotify.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||log.spotify.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||logger.spotify.com^$dnsrewrite=NOERROR;A;48.102.233.174
+||login.app.spotify.com^$dnsrewrite=NOERROR;A;48.102.233.174
+||login.spotify.com^$dnsrewrite=NOERROR;A;48.102.233.174
+||login5.spotify.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||metrics.spotify.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||pixel-static.spotify.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||pixel.spotify.com^$dnsrewrite=NOERROR;A;48.102.233.174
@@ -363,7 +369,6 @@
 ||spotify.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||web-partner.spotify.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||www.spotify.com^$dnsrewrite=NOERROR;A;48.102.233.174
-||audio-fa-tls13.spotifycdn.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||concerts.spotifycdn.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||heads-fa-tls13.spotifycdn.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||heads4-fa-tls13.spotifycdn.com^$dnsrewrite=NOERROR;A;48.102.233.174
@@ -397,12 +402,13 @@
 ||listen.tidal.com^$dnsrewrite=NOERROR;A;217.60.179.6
 ||login.tidal.com^$dnsrewrite=NOERROR;A;217.60.179.6
 ||resources.tidal.com^$dnsrewrite=NOERROR;A;217.60.179.6
-||api.tidal.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||auth.tidal.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||dd.tidal.com^$dnsrewrite=NOERROR;A;48.102.233.174
+||fsu.fa.tidal.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||images.tidal.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||link.tidal.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||listen.tidal.com^$dnsrewrite=NOERROR;A;48.102.233.174
+||login.tidal.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||resources.tidal.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||tidal.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||www.tiktok.com^$dnsrewrite=NOERROR;A;217.60.179.6
@@ -410,11 +416,14 @@
 ||static-assets-1.truthsocial.com^$dnsrewrite=NOERROR;A;217.60.179.6
 ||truthsocial.com^$dnsrewrite=NOERROR;A;217.60.179.6
 ||usher.ttvnw.net^$dnsrewrite=NOERROR;A;217.60.179.6
+||usher.ttvnw.net^$dnsrewrite=NOERROR;A;48.102.233.174
 ||gql.twitch.tv^$dnsrewrite=NOERROR;A;217.60.179.6
 ||gql.twitch.tv^$dnsrewrite=NOERROR;A;48.102.233.174
 ||upsx.weather.com^$dnsrewrite=NOERROR;A;217.60.179.6
 ||weather.com^$dnsrewrite=NOERROR;A;217.60.179.6
+||upsx.weather.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||weather.com^$dnsrewrite=NOERROR;A;48.102.233.174
+||aitestkitchen.withgoogle.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||stitch.withgoogle.com^$dnsrewrite=NOERROR;A;48.102.233.174
 ||accounts.x.ai^$dnsrewrite=NOERROR;A;217.60.179.6
 ||accounts.x.ai^$dnsrewrite=NOERROR;A;48.102.233.174
