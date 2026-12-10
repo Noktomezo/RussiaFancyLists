@@ -39,7 +39,6 @@
 ||discuss.ai.google.dev^$dnsrewrite=NOERROR;A;191.217.212.117
 ||gemini.google.com^$dnsrewrite=NOERROR;A;191.217.212.117
 ||geminiweb-pa.clients6.google.com^$dnsrewrite=NOERROR;A;191.217.212.117
-||notebooklm.google.com^$dnsrewrite=NOERROR;A;191.217.212.117
 ||webchannel-alkalimakersuite-pa.clients6.google.com^$dnsrewrite=NOERROR;A;191.217.212.117
 ||generativelanguage.googleapis.com^$dnsrewrite=NOERROR;A;191.217.212.117
 ||proactivebackend-pa.googleapis.com^$dnsrewrite=NOERROR;A;191.217.212.117
@@ -62,10 +61,15 @@
 ||labs.google^$dnsrewrite=NOERROR;A;191.217.212.117
 ||copilot.microsoft.com^$dnsrewrite=NOERROR;A;191.217.212.117
 ||myjetbrains.com^$dnsrewrite=NOERROR;A;191.217.212.117
+||netflix.ca^$dnsrewrite=NOERROR;A;191.217.212.117
+||netflix.com^$dnsrewrite=NOERROR;A;191.217.212.117
+||netflix.net^$dnsrewrite=NOERROR;A;191.217.212.117
+||nflxext.com^$dnsrewrite=NOERROR;A;191.217.212.117
+||nflximg.com^$dnsrewrite=NOERROR;A;191.217.212.117
+||nflximg.net^$dnsrewrite=NOERROR;A;191.217.212.117
+||nflxsearch.net^$dnsrewrite=NOERROR;A;191.217.212.117
 ||developer.nvidia.com^$dnsrewrite=NOERROR;A;191.217.212.117
 ||install.launcher.omniverse.nvidia.com^$dnsrewrite=NOERROR;A;191.217.212.117
-||nvidia.com^$dnsrewrite=NOERROR;A;191.217.212.117
-||nvidianews.nvidia.com^$dnsrewrite=NOERROR;A;191.217.212.117
 ||cdn.oaistatic.com^$dnsrewrite=NOERROR;A;191.217.212.117
 ||oaistatic.com^$dnsrewrite=NOERROR;A;191.217.212.117
 ||files.oaiusercontent.com^$dnsrewrite=NOERROR;A;191.217.212.117
