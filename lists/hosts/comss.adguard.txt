@@ -94,18 +94,17 @@
 ||ubiservices.cdn.ubi.com^$dnsrewrite=NOERROR;A;2.23.89.244
 ||static3.cdn.ubi.com^$dnsrewrite=NOERROR;A;2.23.89.92
 ||public-ws-ubiservices.ubi.com^$dnsrewrite=NOERROR;A;3.33.249.140
-||ubi.com^$dnsrewrite=NOERROR;A;52.6.7.14
 ||public-ubiservices.ubi.com^$dnsrewrite=NOERROR;A;99.83.188.134
 ||ubisoft.com^$dnsrewrite=NOERROR;A;52.222.149.31
 
 ! Geoblock
+||edgeservices.bing.com^$dnsrewrite=NOERROR;A;176.12.72.184
+||sydney.bing.com^$dnsrewrite=NOERROR;A;176.12.72.184
 ||edgeservices.bing.com^$dnsrewrite=NOERROR;A;206.223.251.18
-||sydney.bing.com^$dnsrewrite=NOERROR;A;206.223.251.18
-||edgeservices.bing.com^$dnsrewrite=NOERROR;A;45.114.60.100
 ||sydney.bing.com^$dnsrewrite=NOERROR;A;45.114.60.100
+||copilot.microsoft.com^$dnsrewrite=NOERROR;A;176.12.72.184
+||designer.microsoft.com^$dnsrewrite=NOERROR;A;176.12.72.184
 ||copilot.microsoft.com^$dnsrewrite=NOERROR;A;206.223.251.18
 ||designer.microsoft.com^$dnsrewrite=NOERROR;A;206.223.251.18
-||copilot.microsoft.com^$dnsrewrite=NOERROR;A;45.114.60.100
-||designer.microsoft.com^$dnsrewrite=NOERROR;A;45.114.60.100
-||xsts.auth.xboxlive.com^$dnsrewrite=NOERROR;A;206.223.251.18
+||xsts.auth.xboxlive.com^$dnsrewrite=NOERROR;A;176.12.72.184
 ||xsts.auth.xboxlive.com^$dnsrewrite=NOERROR;A;45.114.60.100

@@ -94,7 +94,6 @@
 ||ubiservices.cdn.ubi.com^$dnsrewrite=NOERROR;A;2.23.89.244
 ||static3.cdn.ubi.com^$dnsrewrite=NOERROR;A;2.23.89.92
 ||public-ws-ubiservices.ubi.com^$dnsrewrite=NOERROR;A;3.33.249.140
-||ubi.com^$dnsrewrite=NOERROR;A;52.6.7.14
 ||public-ubiservices.ubi.com^$dnsrewrite=NOERROR;A;99.83.188.134
 ||ubisoft.com^$dnsrewrite=NOERROR;A;52.222.149.31
 
@@ -158,15 +157,6 @@
 ||labs.google^$dnsrewrite=NOERROR;A;191.217.212.117
 ||copilot.microsoft.com^$dnsrewrite=NOERROR;A;191.217.212.117
 ||myjetbrains.com^$dnsrewrite=NOERROR;A;191.217.212.117
-||netflix.ca^$dnsrewrite=NOERROR;A;191.217.212.117
-||netflix.com^$dnsrewrite=NOERROR;A;191.217.212.117
-||netflix.net^$dnsrewrite=NOERROR;A;191.217.212.117
-||nflxext.com^$dnsrewrite=NOERROR;A;191.217.212.117
-||nflximg.com^$dnsrewrite=NOERROR;A;191.217.212.117
-||nflximg.net^$dnsrewrite=NOERROR;A;191.217.212.117
-||nflxsearch.net^$dnsrewrite=NOERROR;A;191.217.212.117
-||nflxso.net^$dnsrewrite=NOERROR;A;191.217.212.117
-||nflxvideo.net^$dnsrewrite=NOERROR;A;191.217.212.117
 ||developer.nvidia.com^$dnsrewrite=NOERROR;A;191.217.212.117
 ||install.launcher.omniverse.nvidia.com^$dnsrewrite=NOERROR;A;191.217.212.117
 ||nvidia.com^$dnsrewrite=NOERROR;A;191.217.212.117
