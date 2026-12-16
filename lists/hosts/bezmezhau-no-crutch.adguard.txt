@@ -87,6 +87,7 @@
 ||www3.corsair.com^$dnsrewrite=NOERROR;A;143.20.64.55
 ||coursera.com^$dnsrewrite=NOERROR;A;143.20.64.55
 ||cursor-cdn.com^$dnsrewrite=NOERROR;A;143.20.64.55
+||api2.cursor.sh^$dnsrewrite=NOERROR;A;31.58.216.201
 ||cursor.sh^$dnsrewrite=NOERROR;A;31.58.216.201
 ||cursorapi.com^$dnsrewrite=NOERROR;A;143.20.64.55
 ||api-free.deepl.com^$dnsrewrite=NOERROR;A;143.20.64.55
