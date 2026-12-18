@@ -302,6 +302,7 @@
 ||3dwarehouse.sketchup.com^$dnsrewrite=NOERROR;A;143.20.64.55
 ||extensions.sketchup.com^$dnsrewrite=NOERROR;A;143.20.64.55
 ||sketchup.com^$dnsrewrite=NOERROR;A;143.20.64.55
+||dealer.spotify.com^$dnsrewrite=NOERROR;A;143.20.64.55
 ||account.spotify.com^$dnsrewrite=NOERROR;A;31.58.216.201
 ||accounts.spotify.com^$dnsrewrite=NOERROR;A;31.58.216.201
 ||aet.spotify.com^$dnsrewrite=NOERROR;A;31.58.216.201
@@ -323,7 +324,6 @@
 ||content.spotify.com^$dnsrewrite=NOERROR;A;31.58.216.201
 ||crashdump.spotify.com^$dnsrewrite=NOERROR;A;31.58.216.201
 ||dealer-wg.spotify.com^$dnsrewrite=NOERROR;A;31.58.216.201
-||dealer.spotify.com^$dnsrewrite=NOERROR;A;31.58.216.201
 ||desktop.spotify.com^$dnsrewrite=NOERROR;A;31.58.216.201
 ||edge-web.dual-gslb.spotify.com^$dnsrewrite=NOERROR;A;31.58.216.201
 ||exp.wg.spotify.com^$dnsrewrite=NOERROR;A;31.58.216.201
