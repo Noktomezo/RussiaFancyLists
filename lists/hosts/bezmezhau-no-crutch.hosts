@@ -17,29 +17,18 @@ ff02::2 ip6-allrouters
 143.20.64.55 arduino.cc
 143.20.64.55 atlassian.com marketplace.atlassian.com
 143.20.64.55 audioscrobbler.com
-31.58.216.201 ws.audioscrobbler.com
 143.20.64.55 accounts.autodesk.com autodesk.com autodesk.net damassets.autodesk.net dl.appstreaming.autodesk.com efulfillment.autodesk.com www.autodesk.com
 143.20.64.55 avast.com avast.ru
-31.58.216.201 badoo.app badoo.com
-31.58.216.201 badoocdn.com
 143.20.64.55 basecamp.com
 143.20.64.55 3.basecampapi.com basecampapi.com
 143.20.64.55 bestbuy.com
-31.58.216.201 bing.com edgeservices.bing.com rewards.bing.com sydney.bing.com
 143.20.64.55 ai-chat.bsg.brave.com brave.com
-31.58.216.201 brawlstarsgame.com game-assets.brawlstarsgame.com game.brawlstarsgame.com
 143.20.64.55 profile.broadcom.com
 143.20.64.55 buf.build
-31.58.216.201 bumble.com
 143.20.64.55 buymeacoffee.com
-31.58.216.201 canva-apps.com canva.dev content-management-files.canva.com static.canva.com www.canva.com
-31.58.216.201 capcut.com
 143.20.64.55 cgtrader.com
 143.20.64.55 chaos.com forums.chaos.com try.chaos.com
-31.58.216.201 ab.chatgpt.com chatgpt.com operator.chatgpt.com sora.chatgpt.com webrtc.chatgpt.com
 143.20.64.55 cici.com
-31.58.216.201 clashofclans.com game-assets.clashofclans.com
-31.58.216.201 clashroyaleapp.com game-assets.clashroyaleapp.com
 143.20.64.55 a.claude.ai claude.ai claude.com platform.claude.com
 143.20.64.55 claudemcpclient.com
 143.20.64.55 claudeusercontent.com
@@ -50,10 +39,8 @@ ff02::2 ip6-allrouters
 143.20.64.55 corsair.com www3.corsair.com
 143.20.64.55 coursera.com
 143.20.64.55 cursor-cdn.com
-31.58.216.201 api2.cursor.sh cursor.sh
 143.20.64.55 cursorapi.com
 143.20.64.55 api-free.deepl.com auth.deepl.com backend.deepl.com checkout.www.deepl.com clearance.deepl.com deepl.com dict.deepl.com errortracking.deepl.com experimentation-grpc.deepl.com experimentation.deepl.com gtm.deepl.com ita-free.app.deepl.com ita-free.www.deepl.com login-wall.deepl.com oneshot-free.www.deepl.com ott.deepl.com s.deepl.com shield.deepl.com voice-proxy.www.deepl.com w.deepl.com write-free.www.deepl.com www.deepl.com www2.deepl.com
-31.58.216.201 deezer.com payment.deezer.com www.deezer.com
 143.20.64.55 dell.com dl.dell.com www.dell.com
 143.20.64.55 designify.com
 143.20.64.55 digikey.com
@@ -61,8 +48,6 @@ ff02::2 ip6-allrouters
 143.20.64.55 dtm8.dinamicagenerale.com
 143.20.64.55 dola.com
 143.20.64.55 dyson.com dyson.de dyson.se www.dyson.com www.dyson.fr
-31.58.216.201 api.elevenlabs.io api.us.elevenlabs.io elevenlabs.io help.elevenlabs.io
-31.58.216.201 elevenreader.io
 143.20.64.55 elgato.com marketplace.elgato.com www.elgato.com
 143.20.64.55 eneba.com
 143.20.64.55 enscape3d.com
@@ -70,7 +55,6 @@ ff02::2 ip6-allrouters
 143.20.64.55 euro.com.pl
 143.20.64.55 evike.com
 143.20.64.55 octanorm.expo.shop
-31.58.216.201 api.fitbit.com
 143.20.64.55 framer.com
 143.20.64.55 g2a.com
 143.20.64.55 game8.co
@@ -82,19 +66,15 @@ ff02::2 ip6-allrouters
 143.20.64.55 assets.grok.com grok.com
 143.20.64.55 console.groq.com
 143.20.64.55 guidedhacking.com
-31.58.216.201 guilded.gg
 143.20.64.55 hume.ai
 143.20.64.55 iaai.com
-31.58.216.201 ikea.com
-31.58.216.201 api.imgur.com
 143.20.64.55 indeed.com
-143.20.64.55 intel.de intel.se www.intel.com
+143.20.64.55 intel.com intel.de intel.se www.intel.com
 143.20.64.55 api.app.prod.grazie.aws.intellij.net
 143.20.64.55 downloads.intercomcdn.com
 143.20.64.55 account.jetbrains.com api.jetbrains.ai datalore.jetbrains.com download.jetbrains.com jetbrains.ai jetbrains.space plugins.jetbrains.com youtrack.jetbrains.com
 143.20.64.55 kaleido.ai
 143.20.64.55 labs.google
-31.58.216.201 last.fm
 143.20.64.55 lego.com
 143.20.64.55 lightning.ai
 143.20.64.55 client-api.linear.app constellation.linear.app linear.app public.linear.app s.linear.app static.linear.app uploads.linear.app
@@ -108,13 +88,11 @@ ff02::2 ip6-allrouters
 143.20.64.55 api16-normal-alisg.mchost.guru trae-api-sg.mchost.guru
 143.20.64.55 mediaexpert.pl
 143.20.64.55 mediamarkt.pl
-31.58.216.201 aidemos.meta.com meta.ai meta.com
 143.20.64.55 microcenter.com
 143.20.64.55 microchip.com
 143.20.64.55 copilot.microsoft.com designer.microsoft.com
 143.20.64.55 dr.miromind.ai
 143.20.64.55 mistral.ai
-31.58.216.201 game.mocogame.com
 143.20.64.55 modivo.pl
 143.20.64.55 account.mongodb.com cloud.mongodb.com mongodb.com
 143.20.64.55 monica.im
@@ -127,18 +105,12 @@ ff02::2 ip6-allrouters
 143.20.64.55 ngrok.com
 143.20.64.55 app.notion.com calendar.notion.so notion.com notion.so www.notion.so
 143.20.64.55 developer.nvidia.com
-31.58.216.201 cdn.oaistatic.com oaistatic.com
-31.58.216.201 files.oaiusercontent.com oaiusercontent.com sdmntpritalynorth.oaiusercontent.com sdmntprnortheu.oaiusercontent.com sdmntprpolandcentral.oaiusercontent.com sdmntprukwest.oaiusercontent.com
 143.20.64.55 octanorm.com
 143.20.64.55 geolocation.onetrust.com
-31.58.216.201 android.chat.openai.com api.openai.com auth.openai.com auth0.openai.com cdn.platform.openai.com chat.openai.com developers.openai.com ios.chat.openai.com openai.com platform.openai.com tcr9i.chat.openai.com
-31.58.216.201 tracker.openbittorrent.com
 143.20.64.55 openrouter.ai
 143.20.64.55 cloud.oracle.com oracle.com
 143.20.64.55 padi.com
 143.20.64.55 pandasecurity.com
-31.58.216.201 builds.parsec.app parsec.app public.parsec.app
-31.58.216.201 www.patreon.com
 143.20.64.55 pcmag.com
 143.20.64.55 pi.ai
 143.20.64.55 o.pki.goog
@@ -159,22 +131,14 @@ ff02::2 ip6-allrouters
 143.20.64.55 singlekey-id.com
 143.20.64.55 3dwarehouse.sketchup.com extensions.sketchup.com sketchup.com
 143.20.64.55 dealer.spotify.com
-31.58.216.201 account.spotify.com accounts.spotify.com aet.spotify.com analytics.spotify.com ap-gae2.spotify.com ap-gew1.spotify.com ap-gew4.spotify.com ap-guc3.spotify.com ap-gue1.spotify.com ap-sto3.spotify.com ap.spotify.com api-partner.spotify.com api.spotify.com apresolve.spotify.com auth.spotify.com client.spotify.com clienttoken.spotify.com connect.spotify.com content.spotify.com crashdump.spotify.com dealer-wg.spotify.com desktop.spotify.com edge-web.dual-gslb.spotify.com exp.wg.spotify.com gae2-spclient.spotify.com gce.spotify.com gew1-dealer.g2.spotify.com gew1-dealer.spotify.com gew1-spclient.spotify.com gnl-spclient.spotify.com guc3-dealer.g2.spotify.com guc3-spclient.spotify.com gue1-dealer.g2.spotify.com gue1-spclient.spotify.com image-upload.spotify.com log.spotify.com logger.spotify.com login.app.spotify.com login.spotify.com login5.spotify.com metrics.spotify.com pixel-static.spotify.com pixel.spotify.com spclient.spotify.com spclient.wg.spotify.com spotify.com web-partner.spotify.com www.spotify.com xpui.app.spotify.com
-31.58.216.201 concerts.spotifycdn.com image-cdn-fa.spotifycdn.com mrkt.spotifycdn.com pickasso.spotifycdn.com podz-content.spotifycdn.com seed-mix-image.spotifycdn.com spotifycdn.net thisis-images.spotifycdn.com wap.spotifycdn.com web-sdk-assets.spotifycdn.com
-31.58.216.201 game.squadbustersgame.com squadbustersgame.com
 143.20.64.55 api-global.squareup.com api.squareup.com squareup.com
-31.58.216.201 strava.com
-31.58.216.201 accounts.supercell.com cdn.id.supercell.com clashofclans.inbox.supercell.com security.id.supercell.com store.supercell.com supercell.com
 143.20.64.55 static.superpharm.eu superpharm.eu superpharm.pl
 143.20.64.55 surveymonkey.com
 143.20.64.55 tableau.com
 143.20.64.55 controlplane.tailscale.com pkgs.tailscale.com tailscale.com
 143.20.64.55 download.teamviewer.com
 143.20.64.55 account.templatemonster.com templatemonster.com
-31.58.216.201 api.themoviedb.org themoviedb.org
 143.20.64.55 ti.com
-31.58.216.201 api.tidal.com auth.tidal.com dd.tidal.com fsu.fa.tidal.com images.tidal.com link.tidal.com listen.tidal.com login.tidal.com resources.tidal.com
-31.58.216.201 image.tmdb.org images.tmdb.org tmdb.org
 143.20.64.55 api-sg-central.trae.ai api.trae.ai trae.ai
 143.20.64.55 tria.ge
 143.20.64.55 trueachievements.com
@@ -184,7 +148,6 @@ ff02::2 ip6-allrouters
 143.20.64.55 fw-download.ubnt.com ubnt.com
 143.20.64.55 ultimaker.com
 143.20.64.55 unscreen.com
-31.58.216.201 account.wbgames.com wbgames.com
 143.20.64.55 upsx.weather.com weather.com
 143.20.64.55 whimsical.com
 143.20.64.55 windguru.cz
@@ -194,8 +157,6 @@ ff02::2 ip6-allrouters
 143.20.64.55 users.wix.com
 143.20.64.55 wunderground.com
 143.20.64.55 accounts.x.ai console.x.ai grok.x.com x.ai
-31.58.216.201 xbox.com xboxdesignlab.xbox.com
-31.58.216.201 xgpuweb.gssv-play-prod.xboxlive.com xgpuwebf2p.gssv-play-prod.xboxlive.com xsts.auth.xboxlive.com
 143.20.64.55 accountmanagement.services.xerox.com support.xerox.com www.support.xerox.com xerox.com
 143.20.64.55 xiaomi.eu
 143.20.64.55 yeggi.com
