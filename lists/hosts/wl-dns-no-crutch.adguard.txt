@@ -59,12 +59,11 @@
 ||jetbrains.space^$dnsrewrite=NOERROR;A;191.217.212.117
 ||jetbrains.team^$dnsrewrite=NOERROR;A;191.217.212.117
 ||plugins.jetbrains.com^$dnsrewrite=NOERROR;A;191.217.212.117
+||youtrack.jetbrains.com^$dnsrewrite=NOERROR;A;191.217.212.117
 ||labs.google^$dnsrewrite=NOERROR;A;191.217.212.117
 ||copilot.microsoft.com^$dnsrewrite=NOERROR;A;191.217.212.117
 ||myjetbrains.com^$dnsrewrite=NOERROR;A;191.217.212.117
 ||netflix.ca^$dnsrewrite=NOERROR;A;191.217.212.117
-||netflix.com^$dnsrewrite=NOERROR;A;191.217.212.117
-||netflix.net^$dnsrewrite=NOERROR;A;191.217.212.117
 ||developer.nvidia.com^$dnsrewrite=NOERROR;A;191.217.212.117
 ||install.launcher.omniverse.nvidia.com^$dnsrewrite=NOERROR;A;191.217.212.117
 ||nvidia.com^$dnsrewrite=NOERROR;A;191.217.212.117
@@ -140,6 +139,7 @@
 ||spotify.com^$dnsrewrite=NOERROR;A;191.217.212.117
 ||web-partner.spotify.com^$dnsrewrite=NOERROR;A;191.217.212.117
 ||www.spotify.com^$dnsrewrite=NOERROR;A;191.217.212.117
+||xpui.app.spotify.com^$dnsrewrite=NOERROR;A;191.217.212.117
 ||audio-fa-tls13.spotifycdn.com^$dnsrewrite=NOERROR;A;191.217.212.117
 ||concerts.spotifycdn.com^$dnsrewrite=NOERROR;A;191.217.212.117
 ||heads-fa-tls13.spotifycdn.com^$dnsrewrite=NOERROR;A;191.217.212.117
@@ -161,3 +161,5 @@
 ||x.ai^$dnsrewrite=NOERROR;A;191.217.212.117
 ||xbox.com^$dnsrewrite=NOERROR;A;191.217.212.117
 ||xboxdesignlab.xbox.com^$dnsrewrite=NOERROR;A;191.217.212.117
+||xsts.auth.xboxlive.com^$dnsrewrite=NOERROR;A;191.217.212.117
+||youtrack.cloud^$dnsrewrite=NOERROR;A;191.217.212.117
