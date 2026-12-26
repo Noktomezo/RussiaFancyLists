@@ -5,9 +5,15 @@ ff02::1 ip6-allnodes
 ff02::2 ip6-allrouters
 
 # Geoblock
-37.221.93.128 ab.chatgpt.com webrtc.chatgpt.com
-37.221.93.128 aisandbox-pa.googleapis.com robinfrontend-pa.googleapis.com
+37.221.93.128 chatgpt.com operator.chatgpt.com sora.chatgpt.com
+45.131.64.204 chatgpt.com operator.chatgpt.com sora.chatgpt.com
+31.31.207.68 api-free.deepl.com backend.deepl.com deepl.com login-wall.deepl.com s.deepl.com w.deepl.com www.deepl.com
+143.20.64.55 gemini.google.com geminiweb-pa.clients6.google.com
+143.20.64.55 aisandbox-pa.googleapis.com
+37.221.93.128 generativelanguage.googleapis.com
+45.131.64.204 generativelanguage.googleapis.com robinfrontend-pa.googleapis.com
 37.221.93.128 labs.google
-37.221.93.128 api.manus.im manus.im
-37.221.93.128 files.oaiusercontent.com oaiusercontent.com sdmntpritalynorth.oaiusercontent.com sdmntprnortheu.oaiusercontent.com sdmntprpolandcentral.oaiusercontent.com sdmntprukwest.oaiusercontent.com
-37.221.93.128 accounts.x.ai console.x.ai x.ai
+45.131.64.204 labs.google
+31.31.207.68 api.manus.im manus.im
+31.31.207.68 auth0.openai.com cdn.platform.openai.com chat.openai.com developers.openai.com ios.chat.openai.com openai.com platform.openai.com tcr9i.chat.openai.com videos.openai.com
+143.20.64.55 accounts.x.ai console.x.ai
