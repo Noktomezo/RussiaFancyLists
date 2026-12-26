@@ -1,0 +1,29 @@
+# Loopback
+127.0.0.1 localhost
+::1 localhost ip6-localhost ip6-loopback
+ff02::1 ip6-allnodes
+ff02::2 ip6-allrouters
+
+# Geoblock
+37.221.93.128 ab.chatgpt.com
+45.131.64.204 ab.chatgpt.com webrtc.chatgpt.com
+37.221.93.128 api2.cursor.sh
+45.131.64.204 api2.cursor.sh
+31.31.207.68 api-free.deepl.com backend.deepl.com deepl.com s.deepl.com w.deepl.com www.deepl.com
+37.221.93.128 login-wall.deepl.com www2.deepl.com
+45.131.64.204 login-wall.deepl.com www2.deepl.com
+37.221.93.128 aistudio.google.com alkalimakersuite-pa.clients6.google.com flow.google.com jules.google.com notebook.google.com notebooklm.google.com
+45.131.64.204 aistudio.google.com alkalimakersuite-pa.clients6.google.com flow.google.com jules.google.com notebook.google.com notebooklm.google.com
+37.221.93.128 aisandbox-pa.googleapis.com generativelanguage.googleapis.com robinfrontend-pa.googleapis.com
+45.131.64.204 aisandbox-pa.googleapis.com generativelanguage.googleapis.com robinfrontend-pa.googleapis.com
+37.221.93.128 labs.google
+37.221.93.128 api.manus.im manus.im
+45.131.64.204 api.manus.im manus.im
+31.31.207.68 copilot.microsoft.com
+37.221.93.128 files.oaiusercontent.com oaiusercontent.com sdmntpritalynorth.oaiusercontent.com sdmntprnortheu.oaiusercontent.com sdmntprpolandcentral.oaiusercontent.com sdmntprukwest.oaiusercontent.com
+45.131.64.204 files.oaiusercontent.com oaiusercontent.com sdmntpritalynorth.oaiusercontent.com sdmntprnortheu.oaiusercontent.com sdmntprpolandcentral.oaiusercontent.com sdmntprukwest.oaiusercontent.com
+31.31.207.68 android.chat.openai.com auth.openai.com
+37.221.93.128 api.openai.com
+45.131.64.204 api.openai.com auth0.openai.com cdn.platform.openai.com chat.openai.com developers.openai.com ios.chat.openai.com openai.com platform.openai.com tcr9i.chat.openai.com videos.openai.com
+37.221.93.128 accounts.x.ai console.x.ai x.ai
+45.131.64.204 accounts.x.ai console.x.ai x.ai

@@ -136,6 +136,8 @@
 ||discuss.ai.google.dev^$dnsrewrite=NOERROR;A;191.217.212.117
 ||gemini.google.com^$dnsrewrite=NOERROR;A;191.217.212.117
 ||geminiweb-pa.clients6.google.com^$dnsrewrite=NOERROR;A;191.217.212.117
+||notebook.google.com^$dnsrewrite=NOERROR;A;191.217.212.117
+||notebooklm.google.com^$dnsrewrite=NOERROR;A;191.217.212.117
 ||webchannel-alkalimakersuite-pa.clients6.google.com^$dnsrewrite=NOERROR;A;191.217.212.117
 ||generativelanguage.googleapis.com^$dnsrewrite=NOERROR;A;191.217.212.117
 ||proactivebackend-pa.googleapis.com^$dnsrewrite=NOERROR;A;191.217.212.117
