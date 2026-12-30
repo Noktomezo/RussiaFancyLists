@@ -5,25 +5,6 @@ ff02::1 ip6-allnodes
 ff02::2 ip6-allrouters
 
 # Geoblock
-191.217.212.117 anthropic.com api.anthropic.com console.anthropic.com
-5.83.158.212 chatgpt.com
-31.31.207.68 claude.com
-31.31.207.68 claudeusercontent.com
-45.131.64.204 api2.cursor.sh
-5.83.158.212 api2.cursor.sh
-31.31.207.68 api-free.deepl.com backend.deepl.com deepl.com
-31.31.207.68 gemini.google.com geminiweb-pa.clients6.google.com
-37.221.93.128 jules.google.com
-45.131.64.204 flow.google.com jules.google.com
-5.83.158.212 flow.google.com
-37.221.93.128 aisandbox-pa.googleapis.com generativelanguage.googleapis.com
-45.131.64.204 generativelanguage.googleapis.com
-5.83.158.212 aisandbox-pa.googleapis.com
-191.217.212.117 assets.grok.com grok.com
-37.221.93.128 api.manus.im
-5.83.158.212 api.manus.im
-31.31.207.68 copilot.microsoft.com
-31.31.207.68 android.chat.openai.com api.openai.com auth.openai.com auth0.openai.com cdn.platform.openai.com chat.openai.com developers.openai.com ios.chat.openai.com
-37.221.93.128 accounts.x.ai
-45.131.64.204 console.x.ai
-5.83.158.212 accounts.x.ai console.x.ai
+152.228.98.30 anthropic.com api.anthropic.com console.anthropic.com
+152.228.98.30 a.claude.ai claude.ai claude.com platform.claude.com
+152.228.98.30 gemini.google.com geminiweb-pa.clients6.google.com
