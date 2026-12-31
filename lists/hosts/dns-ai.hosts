@@ -41,10 +41,15 @@ ff02::2 ip6-allrouters
 
 # Geoblock
 191.217.212.117 anthropic.com api.anthropic.com console.anthropic.com
+152.228.98.30 ab.chatgpt.com webrtc.chatgpt.com
 37.221.93.128 aisandbox-pa.googleapis.com generativelanguage.googleapis.com
-45.131.64.204 aisandbox-pa.googleapis.com generativelanguage.googleapis.com
+45.131.64.204 aisandbox-pa.googleapis.com generativelanguage.googleapis.com robinfrontend-pa.googleapis.com
 191.217.212.117 assets.grok.com grok.com
-37.221.93.128 api.manus.im
-45.131.64.204 api.manus.im
-37.221.93.128 accounts.x.ai console.x.ai
-45.131.64.204 accounts.x.ai console.x.ai
+37.221.93.128 labs.google
+45.131.64.204 labs.google
+37.221.93.128 api.manus.im manus.im
+45.131.64.204 manus.im
+152.228.98.30 files.oaiusercontent.com oaiusercontent.com sdmntpritalynorth.oaiusercontent.com sdmntprnortheu.oaiusercontent.com sdmntprpolandcentral.oaiusercontent.com sdmntprukwest.oaiusercontent.com
+152.228.98.30 auth.openai.com
+37.221.93.128 accounts.x.ai console.x.ai x.ai
+45.131.64.204 accounts.x.ai console.x.ai x.ai
