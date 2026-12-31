@@ -5,21 +5,11 @@ ff02::1 ip6-allnodes
 ff02::2 ip6-allrouters
 
 # Geoblock
-152.228.98.30 anthropic.com api.anthropic.com console.anthropic.com
-5.83.158.212 chatgpt.com
-152.228.98.30 a.claude.ai claude.ai claude.com
-45.131.64.204 api2.cursor.sh
-5.83.158.212 api2.cursor.sh
-37.221.93.128 deepl.com
-45.131.64.204 backend.deepl.com deepl.com
-5.83.158.212 backend.deepl.com
-152.228.98.30 gemini.google.com geminiweb-pa.clients6.google.com
-5.83.158.212 aistudio.google.com alkalimakersuite-pa.clients6.google.com
-5.83.158.212 aisandbox-pa.googleapis.com
+191.217.212.117 anthropic.com api.anthropic.com console.anthropic.com
+37.221.93.128 aisandbox-pa.googleapis.com generativelanguage.googleapis.com
+45.131.64.204 aisandbox-pa.googleapis.com generativelanguage.googleapis.com
+191.217.212.117 assets.grok.com grok.com
+37.221.93.128 api.manus.im
 45.131.64.204 api.manus.im
-5.83.158.212 api.manus.im
-37.221.93.128 auth0.openai.com developers.openai.com
-45.131.64.204 android.chat.openai.com api.openai.com auth.openai.com cdn.platform.openai.com chat.openai.com developers.openai.com
-5.83.158.212 android.chat.openai.com api.openai.com auth.openai.com auth0.openai.com cdn.platform.openai.com chat.openai.com
 37.221.93.128 accounts.x.ai console.x.ai
 45.131.64.204 accounts.x.ai console.x.ai
