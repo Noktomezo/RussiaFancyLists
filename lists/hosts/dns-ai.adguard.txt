@@ -98,16 +98,14 @@
 ||ubisoft.com^$dnsrewrite=NOERROR;A;52.222.149.31
 
 ! Geoblock
-||ab.chatgpt.com^$dnsrewrite=NOERROR;A;31.58.216.201
-||chatgpt.com^$dnsrewrite=NOERROR;A;31.58.216.201
-||a.claude.ai^$dnsrewrite=NOERROR;A;143.20.64.55
-||claude.ai^$dnsrewrite=NOERROR;A;143.20.64.55
 ||aisandbox-pa.googleapis.com^$dnsrewrite=NOERROR;A;37.221.93.128
 ||generativelanguage.googleapis.com^$dnsrewrite=NOERROR;A;37.221.93.128
 ||aisandbox-pa.googleapis.com^$dnsrewrite=NOERROR;A;45.131.64.204
 ||generativelanguage.googleapis.com^$dnsrewrite=NOERROR;A;45.131.64.204
-||api.manus.im^$dnsrewrite=NOERROR;A;37.221.93.128
+||assets.grok.com^$dnsrewrite=NOERROR;A;191.217.212.117
+||grok.com^$dnsrewrite=NOERROR;A;191.217.212.117
 ||api.manus.im^$dnsrewrite=NOERROR;A;45.131.64.204
-||files.oaiusercontent.com^$dnsrewrite=NOERROR;A;31.58.216.201
+||accounts.x.ai^$dnsrewrite=NOERROR;A;37.221.93.128
+||console.x.ai^$dnsrewrite=NOERROR;A;37.221.93.128
 ||accounts.x.ai^$dnsrewrite=NOERROR;A;45.131.64.204
 ||console.x.ai^$dnsrewrite=NOERROR;A;45.131.64.204
