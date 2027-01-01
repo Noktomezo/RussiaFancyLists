@@ -2,15 +2,16 @@
 ! Homepage: https://github.com/Noktomezo/RussiaFancyLists
 
 ! Geoblock
-||anthropic.com^$dnsrewrite=NOERROR;A;152.228.98.30
-||api.anthropic.com^$dnsrewrite=NOERROR;A;152.228.98.30
-||console.anthropic.com^$dnsrewrite=NOERROR;A;152.228.98.30
-||a.claude.ai^$dnsrewrite=NOERROR;A;152.228.98.30
-||claude.ai^$dnsrewrite=NOERROR;A;152.228.98.30
-||claudeusercontent.com^$dnsrewrite=NOERROR;A;152.228.98.30
+||ab.chatgpt.com^$dnsrewrite=NOERROR;A;31.58.216.201
+||chatgpt.com^$dnsrewrite=NOERROR;A;31.58.216.201
+||a.claude.ai^$dnsrewrite=NOERROR;A;143.20.64.55
+||claude.ai^$dnsrewrite=NOERROR;A;143.20.64.55
+||aisandbox-pa.googleapis.com^$dnsrewrite=NOERROR;A;37.221.93.128
+||generativelanguage.googleapis.com^$dnsrewrite=NOERROR;A;37.221.93.128
+||aisandbox-pa.googleapis.com^$dnsrewrite=NOERROR;A;45.131.64.204
+||generativelanguage.googleapis.com^$dnsrewrite=NOERROR;A;45.131.64.204
 ||api.manus.im^$dnsrewrite=NOERROR;A;37.221.93.128
 ||api.manus.im^$dnsrewrite=NOERROR;A;45.131.64.204
-||accounts.x.ai^$dnsrewrite=NOERROR;A;37.221.93.128
-||console.x.ai^$dnsrewrite=NOERROR;A;37.221.93.128
+||files.oaiusercontent.com^$dnsrewrite=NOERROR;A;31.58.216.201
 ||accounts.x.ai^$dnsrewrite=NOERROR;A;45.131.64.204
 ||console.x.ai^$dnsrewrite=NOERROR;A;45.131.64.204

@@ -5,10 +5,11 @@ ff02::1 ip6-allnodes
 ff02::2 ip6-allrouters
 
 # Geoblock
-152.228.98.30 anthropic.com api.anthropic.com console.anthropic.com
-152.228.98.30 a.claude.ai claude.ai
-152.228.98.30 claudeusercontent.com
+31.58.216.201 ab.chatgpt.com chatgpt.com
+143.20.64.55 a.claude.ai claude.ai
+37.221.93.128 aisandbox-pa.googleapis.com generativelanguage.googleapis.com
+45.131.64.204 aisandbox-pa.googleapis.com generativelanguage.googleapis.com
 37.221.93.128 api.manus.im
 45.131.64.204 api.manus.im
-37.221.93.128 accounts.x.ai console.x.ai
+31.58.216.201 files.oaiusercontent.com
 45.131.64.204 accounts.x.ai console.x.ai
