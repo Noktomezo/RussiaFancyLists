@@ -40,9 +40,9 @@ ff02::2 ip6-allrouters
 52.222.149.31 ubisoft.com
 
 # Geoblock
-37.221.93.128 aisandbox-pa.googleapis.com generativelanguage.googleapis.com
-45.131.64.204 aisandbox-pa.googleapis.com generativelanguage.googleapis.com
+191.217.212.117 anthropic.com api.anthropic.com console.anthropic.com
 191.217.212.117 assets.grok.com grok.com
-45.131.64.204 api.manus.im
-37.221.93.128 accounts.x.ai console.x.ai
-45.131.64.204 accounts.x.ai console.x.ai
+37.221.93.128 api.manus.im manus.im
+45.131.64.204 api.manus.im manus.im
+37.221.93.128 accounts.x.ai console.x.ai x.ai
+45.131.64.204 accounts.x.ai console.x.ai x.ai
